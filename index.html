@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriGuide — Sell Smart, Not Fast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand" onclick="showHome()" role="button" tabindex="0">
+            <span class="brand-icon">🌱</span>
+            <div>
+                <h2>AgriGuide</h2>
+                <span class="brand-sub" data-i18n="brandSub">Sell Smart, Not Fast</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <nav>
+                <a href="#home" id="navHome" class="nav-link active" onclick="showHome(); return false;" data-i18n="navHome">Home</a>
+                <a href="#fruits" id="navFruits" class="nav-link" onclick="showFruits(); return false;" data-i18n="navFruits">Fruits</a>
+                <a href="#vegetables" id="navVegetables" class="nav-link" onclick="showVegetables(); return false;" data-i18n="navVegetables">Vegetables</a>
+                <a href="#spices" id="navSpices" class="nav-link" onclick="showSpices(); return false;" data-i18n="navSpices">Spices</a>
+                <a href="#about" id="navAbout" class="nav-link" onclick="showAbout(); return false;" data-i18n="navAbout">About</a>
+            </nav>
+            <div class="lang-toggle" role="group" aria-label="Language switcher">
+                <button type="button" id="langEnBtn" class="lang-btn active" onclick="setLanguage('en')">EN</button>
+                <button type="button" id="langTeBtn" class="lang-btn" onclick="setLanguage('te')">తెలుగు</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SCREEN 1: HOME PAGE -->
+    <main id="homePage" class="screen">
+        <div class="hero">
+            <p class="tagline" data-i18n="heroTagline">SELL SMART, NOT FAST • AI MANDI ADVISOR</p>
+            <h1 data-i18n="heroTitle">Welcome to AgriGuide</h1>
+            <p class="hero-desc" data-i18n="heroDesc">
+                Compare nearby mandis by real take-home profit — not just headline price.
+                Factor in transport, storage, spoilage, and market fees, with an AI advisor in English &amp; Telugu.
+            </p>
+            <div class="hero-actions">
+                <button type="button" class="btn-primary" onclick="startApp()" data-i18n="getStarted">Get Started →</button>
+                <button type="button" class="btn-secondary" onclick="showAbout()" data-i18n="learnMore">How It Works</button>
+            </div>
+            <div class="feature-strip">
+                <div class="feature-card">
+                    <span>📊</span>
+                    <h3 data-i18n="feat1Title">Net Profit Ranking</h3>
+                    <p data-i18n="feat1Desc">Deducts transport, storage, spoilage &amp; mandi fees.</p>
+                </div>
+                <div class="feature-card">
+                    <span>⏰</span>
+                    <h3 data-i18n="feat2Title">Sell Now vs. Wait</h3>
+                    <p data-i18n="feat2Desc">Finds the best selling day within your storage capacity.</p>
+                </div>
+                <div class="feature-card">
+                    <span>🗣️</span>
+                    <h3 data-i18n="feat3Title">English &amp; Telugu AI</h3>
+                    <p data-i18n="feat3Desc">Ask follow-up questions in English, తెలుగు, or Tanglish.</p>
+                </div>
+            </div>
+
+            <!-- PRODUCE SECTIONS SHOWCASE -->
+            <div class="home-sections">
+                <div class="home-sections-head">
+                    <span class="tagline" data-i18n="sectionsTagline">EXPLORE BY CATEGORY</span>
+                    <h2 data-i18n="sectionsTitle">Browse Fruits, Vegetables &amp; Spices</h2>
+                    <p data-i18n="sectionsSubtitle">Select any section to explore every crop with photos, average mandi prices, and storage tips — then sell smart.</p>
+                </div>
+                <div class="section-cards-grid">
+                    <article class="section-preview-card" onclick="showFruits()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')showFruits()">
+                        <div class="section-preview-media">
+                            <img src="images/fruits-banner.jpg" alt="Fresh Indian Fruits">
+                            <div class="section-preview-scrim"></div>
+                            <span class="section-count-badge" id="homeFruitsCount">8 Fruits</span>
+                        </div>
+                        <div class="section-preview-body">
+                            <h3 data-i18n="catFruitsTitle">🍎 Fruits</h3>
+                            <p data-i18n="catFruitsDesc">Mango, Banana, Pomegranate, Guava, Papaya, Grapes, Sweet Lime &amp; Orange.</p>
+                            <span class="section-preview-cta" data-i18n="viewAllFruits">View All Fruits →</span>
+                        </div>
+                    </article>
+
+                    <article class="section-preview-card" onclick="showVegetables()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')showVegetables()">
+                        <div class="section-preview-media">
+                            <img src="images/vegetables-banner.jpg" alt="Fresh Indian Vegetables">
+                            <div class="section-preview-scrim"></div>
+                            <span class="section-count-badge" id="homeVegetablesCount">12 Vegetables</span>
+                        </div>
+                        <div class="section-preview-body">
+                            <h3 data-i18n="catVegetablesTitle">🥕 Vegetables</h3>
+                            <p data-i18n="catVegetablesDesc">Tomato, Onion, Potato, Brinjal, Okra, Cabbage, Cauliflower, Chilli, Carrot &amp; more.</p>
+                            <span class="section-preview-cta" data-i18n="viewAllVegetables">View All Vegetables →</span>
+                        </div>
+                    </article>
+
+                    <article class="section-preview-card" onclick="showSpices()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')showSpices()">
+                        <div class="section-preview-media">
+                            <img src="images/spices-banner.jpg" alt="Indian Spices & Condiments">
+                            <div class="section-preview-scrim"></div>
+                            <span class="section-count-badge" id="homeSpicesCount">6 Spices</span>
+                        </div>
+                        <div class="section-preview-body">
+                            <h3 data-i18n="catSpicesTitle">🌶️ Spices &amp; Condiments</h3>
+                            <p data-i18n="catSpicesDesc">Dry Red Chilli, Turmeric, Ginger, Coriander Seed, Cumin &amp; Black Pepper.</p>
+                            <span class="section-preview-cta" data-i18n="viewAllSpices">View All Spices →</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- SELLING BANNER CTA -->
+            <div class="home-sell-banner">
+                <div class="home-sell-banner-overlay"></div>
+                <div class="home-sell-banner-content">
+                    <span class="tagline light-tagline" data-i18n="sellBannerTag">DIRECT MANDI PROFIT COMPARISON</span>
+                    <h2 data-i18n="sellBannerTitle">Ready to Sell Your Harvest?</h2>
+                    <p data-i18n="sellBannerDesc">Enter your crop, quantity, and location to rank your 10 nearest mandis by real take-home profit.</p>
+                    <button type="button" class="btn-primary" onclick="startApp()" data-i18n="sellBannerBtn">Start Selling Comparison →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SCREEN 1B: FRUITS PAGE -->
+    <section id="fruitsPage" class="screen category-screen">
+        <div class="category-hero" style="background-image: url('images/fruits-banner.jpg');">
+            <div class="category-hero-overlay overlay-fruits"></div>
+            <div class="category-hero-inner">
+                <span class="category-pill-badge" data-i18n="fruitsBadge">FRESH INDIAN FRUITS SECTION</span>
+                <h1 data-i18n="fruitsPageTitle">🍎 Fresh Fruits Market</h1>
+                <p data-i18n="fruitsPageSubtitle">Explore all fruits with base mandi prices, shelf-life ratings, and safe storage advice. Pick any fruit to compare nearby mandis and sell smart.</p>
+                <div class="category-hero-stats" id="fruitsStats"></div>
+                <div class="category-hero-actions">
+                    <button type="button" class="btn-primary" onclick="startApp()" data-i18n="goToSellBtn">Sell Your Produce →</button>
+                    <button type="button" class="btn-light" onclick="showVegetables()" data-i18n="switchVegetablesBtn">Explore Vegetables →</button>
+                    <button type="button" class="btn-light" onclick="showSpices()" data-i18n="switchSpicesBtn">Explore Spices →</button>
+                </div>
+            </div>
+        </div>
+        <div class="category-content">
+            <div class="category-toolbar">
+                <input type="search" id="fruitsSearch" class="cat-search" data-i18n-placeholder="phFruitsSearch" placeholder="Search fruits (e.g., Mango, మామిడి, Banana...)" oninput="renderCategoryGrid('fruits')">
+                <div class="cat-filters" id="fruitsPerishFilters">
+                    <button type="button" class="filter-chip active" data-filter="all" onclick="setCategoryFilter('fruits','all')" data-i18n="filterAll">All</button>
+                    <button type="button" class="filter-chip" data-filter="High" onclick="setCategoryFilter('fruits','High')" data-i18n="filterHighPerish">High Perish</button>
+                    <button type="button" class="filter-chip" data-filter="Medium" onclick="setCategoryFilter('fruits','Medium')" data-i18n="filterMedPerish">Medium Perish</button>
+                    <button type="button" class="filter-chip" data-filter="Low" onclick="setCategoryFilter('fruits','Low')" data-i18n="filterLowPerish">Low Perish</button>
+                </div>
+                <select id="fruitsSort" class="cat-sort" aria-label="Sort fruits" onchange="renderCategoryGrid('fruits')">
+                    <option value="default" data-i18n="sortDefault">Sort: Default</option>
+                    <option value="price-asc" data-i18n="sortPriceAsc">Price: Low → High</option>
+                    <option value="price-desc" data-i18n="sortPriceDesc">Price: High → Low</option>
+                    <option value="storage-desc" data-i18n="sortStorageDesc">Shelf Life: Longest</option>
+                </select>
+            </div>
+            <div class="produce-grid" id="fruitsGrid"></div>
+            <div class="category-footer-nav">
+                <button type="button" class="btn-secondary" onclick="showHome()" data-i18n="backHome">← Back to Home</button>
+                <div class="sibling-links">
+                    <button type="button" class="btn-ghost" onclick="showVegetables()" data-i18n="navVegetables">Vegetables</button>
+                    <button type="button" class="btn-ghost" onclick="showSpices()" data-i18n="navSpices">Spices</button>
+                    <button type="button" class="btn-primary" onclick="startApp()" data-i18n="goToSellBtn">Sell Your Produce →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 1C: VEGETABLES PAGE -->
+    <section id="vegetablesPage" class="screen category-screen">
+        <div class="category-hero" style="background-image: url('images/vegetables-banner.jpg');">
+            <div class="category-hero-overlay overlay-vegetables"></div>
+            <div class="category-hero-inner">
+                <span class="category-pill-badge" data-i18n="vegetablesBadge">FARM-FRESH VEGETABLES SECTION</span>
+                <h1 data-i18n="vegetablesPageTitle">🥕 Farm Vegetables Market</h1>
+                <p data-i18n="vegetablesPageSubtitle">Browse every vegetable with live-style base mandi prices, spoilage sensitivity, and storage tips. Click any vegetable to find the highest-profit mandi.</p>
+                <div class="category-hero-stats" id="vegetablesStats"></div>
+                <div class="category-hero-actions">
+                    <button type="button" class="btn-primary" onclick="startApp()" data-i18n="goToSellBtn">Sell Your Produce →</button>
+                    <button type="button" class="btn-light" onclick="showFruits()" data-i18n="switchFruitsBtn">Explore Fruits →</button>
+                    <button type="button" class="btn-light" onclick="showSpices()" data-i18n="switchSpicesBtn">Explore Spices →</button>
+                </div>
+            </div>
+        </div>
+        <div class="category-content">
+            <div class="category-toolbar">
+                <input type="search" id="vegetablesSearch" class="cat-search" data-i18n-placeholder="phVegetablesSearch" placeholder="Search vegetables (e.g., Tomato, టమాటా, Onion...)" oninput="renderCategoryGrid('vegetables')">
+                <div class="cat-filters" id="vegetablesPerishFilters">
+                    <button type="button" class="filter-chip active" data-filter="all" onclick="setCategoryFilter('vegetables','all')" data-i18n="filterAll">All</button>
+                    <button type="button" class="filter-chip" data-filter="High" onclick="setCategoryFilter('vegetables','High')" data-i18n="filterHighPerish">High Perish</button>
+                    <button type="button" class="filter-chip" data-filter="Medium" onclick="setCategoryFilter('vegetables','Medium')" data-i18n="filterMedPerish">Medium Perish</button>
+                    <button type="button" class="filter-chip" data-filter="Low" onclick="setCategoryFilter('vegetables','Low')" data-i18n="filterLowPerish">Low Perish</button>
+                </div>
+                <select id="vegetablesSort" class="cat-sort" aria-label="Sort vegetables" onchange="renderCategoryGrid('vegetables')">
+                    <option value="default" data-i18n="sortDefault">Sort: Default</option>
+                    <option value="price-asc" data-i18n="sortPriceAsc">Price: Low → High</option>
+                    <option value="price-desc" data-i18n="sortPriceDesc">Price: High → Low</option>
+                    <option value="storage-desc" data-i18n="sortStorageDesc">Shelf Life: Longest</option>
+                </select>
+            </div>
+            <div class="produce-grid" id="vegetablesGrid"></div>
+            <div class="category-footer-nav">
+                <button type="button" class="btn-secondary" onclick="showHome()" data-i18n="backHome">← Back to Home</button>
+                <div class="sibling-links">
+                    <button type="button" class="btn-ghost" onclick="showFruits()" data-i18n="navFruits">Fruits</button>
+                    <button type="button" class="btn-ghost" onclick="showSpices()" data-i18n="navSpices">Spices</button>
+                    <button type="button" class="btn-primary" onclick="startApp()" data-i18n="goToSellBtn">Sell Your Produce →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 1D: SPICES PAGE -->
+    <section id="spicesPage" class="screen category-screen">
+        <div class="category-hero" style="background-image: url('images/spices-banner.jpg');">
+            <div class="category-hero-overlay overlay-spices"></div>
+            <div class="category-hero-inner">
+                <span class="category-pill-badge" data-i18n="spicesBadge">INDIAN SPICES &amp; CONDIMENTS SECTION</span>
+                <h1 data-i18n="spicesPageTitle">🌶️ Spices &amp; Condiments Market</h1>
+                <p data-i18n="spicesPageSubtitle">High-value Indian spices with long shelf life and strong mandi premiums. Compare base prices, dry storage guidance, and launch profit comparisons instantly.</p>
+                <div class="category-hero-stats" id="spicesStats"></div>
+                <div class="category-hero-actions">
+                    <button type="button" class="btn-primary" onclick="startApp()" data-i18n="goToSellBtn">Sell Your Produce →</button>
+                    <button type="button" class="btn-light" onclick="showFruits()" data-i18n="switchFruitsBtn">Explore Fruits →</button>
+                    <button type="button" class="btn-light" onclick="showVegetables()" data-i18n="switchVegetablesBtn">Explore Vegetables →</button>
+                </div>
+            </div>
+        </div>
+        <div class="category-content">
+            <div class="category-toolbar">
+                <input type="search" id="spicesSearch" class="cat-search" data-i18n-placeholder="phSpicesSearch" placeholder="Search spices (e.g., Turmeric, పసుపు, Chilli...)" oninput="renderCategoryGrid('spices')">
+                <div class="cat-filters" id="spicesPerishFilters">
+                    <button type="button" class="filter-chip active" data-filter="all" onclick="setCategoryFilter('spices','all')" data-i18n="filterAll">All</button>
+                    <button type="button" class="filter-chip" data-filter="High" onclick="setCategoryFilter('spices','High')" data-i18n="filterHighPerish">High Perish</button>
+                    <button type="button" class="filter-chip" data-filter="Medium" onclick="setCategoryFilter('spices','Medium')" data-i18n="filterMedPerish">Medium Perish</button>
+                    <button type="button" class="filter-chip" data-filter="Low" onclick="setCategoryFilter('spices','Low')" data-i18n="filterLowPerish">Low Perish</button>
+                </div>
+                <select id="spicesSort" class="cat-sort" aria-label="Sort spices" onchange="renderCategoryGrid('spices')">
+                    <option value="default" data-i18n="sortDefault">Sort: Default</option>
+                    <option value="price-asc" data-i18n="sortPriceAsc">Price: Low → High</option>
+                    <option value="price-desc" data-i18n="sortPriceDesc">Price: High → Low</option>
+                    <option value="storage-desc" data-i18n="sortStorageDesc">Shelf Life: Longest</option>
+                </select>
+            </div>
+            <div class="produce-grid" id="spicesGrid"></div>
+            <div class="category-footer-nav">
+                <button type="button" class="btn-secondary" onclick="showHome()" data-i18n="backHome">← Back to Home</button>
+                <div class="sibling-links">
+                    <button type="button" class="btn-ghost" onclick="showFruits()" data-i18n="navFruits">Fruits</button>
+                    <button type="button" class="btn-ghost" onclick="showVegetables()" data-i18n="navVegetables">Vegetables</button>
+                    <button type="button" class="btn-primary" onclick="startApp()" data-i18n="goToSellBtn">Sell Your Produce →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 2: ABOUT PAGE -->
+    <section id="aboutPage" class="screen">
+        <div class="card-container about-container">
+            <h2 data-i18n="aboutTitle">About AgriGuide</h2>
+            <p class="subtitle" data-i18n="aboutSubtitle">Helping farmers maximize take-home profit with transparent data.</p>
+
+            <div class="about-grid">
+                <div class="about-step">
+                    <span class="step-num">1</span>
+                    <div>
+                        <h3 data-i18n="step1Title">Enter Harvest Details</h3>
+                        <p data-i18n="step1Desc">Add your crop, quantity (KG), quality grade, village/district, and safe storage days.</p>
+                    </div>
+                </div>
+                <div class="about-step">
+                    <span class="step-num">2</span>
+                    <div>
+                        <h3 data-i18n="step2Title">Deterministic Profit Engine</h3>
+                        <p data-i18n="step2Desc">Every cost — quality-adjusted price, distance-based transport, storage, crop spoilage, and APMC fees — is calculated transparently on the server.</p>
+                    </div>
+                </div>
+                <div class="about-step">
+                    <span class="step-num">3</span>
+                    <div>
+                        <h3 data-i18n="step3Title">Grounded AI Mandi Advisor</h3>
+                        <p data-i18n="step3Desc">Our Gemini-powered assistant explains recommendations strictly using project figures in simple English or Telugu — never inventing prices.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-banner" data-i18n="aboutDisclaimer">
+                ⚠️ Hackathon Note: Current mandi prices, distances, and logistics rates are simulated demonstration data across Telangana &amp; Andhra Pradesh mandis — architected for easy connection to live Agmarknet / eNAM APIs.
+            </div>
+
+            <div class="btn-row">
+                <button type="button" class="btn-primary" onclick="startApp()" data-i18n="getStarted">Get Started →</button>
+                <button type="button" class="btn-secondary" onclick="showHome()" data-i18n="backHome">← Back to Home</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 3: FARMER FORM (SELLING PAGE WITH BACKGROUND PHOTO) -->
+    <section id="farmerForm" class="screen selling-screen">
+        <div class="selling-bg-overlay"></div>
+        <div class="selling-inner">
+            <div class="selling-quick-cats">
+                <span class="quick-cats-label" data-i18n="browseBeforeSell">Browse produce:</span>
+                <button type="button" class="quick-cat-pill" onclick="showFruits()" data-i18n="quickFruitsPill">🍎 Fruits</button>
+                <button type="button" class="quick-cat-pill" onclick="showVegetables()" data-i18n="quickVegetablesPill">🥕 Vegetables</button>
+                <button type="button" class="quick-cat-pill" onclick="showSpices()" data-i18n="quickSpicesPill">🌶️ Spices</button>
+            </div>
+            <div class="card-container form-container selling-card">
+                <span class="selling-badge" data-i18n="sellingBadge">🌾 DIRECT MANDI SELLING ASSISTANT</span>
+                <h2 data-i18n="formTitle">🌾 Enter Your Crop Details</h2>
+                <p class="subtitle" data-i18n="formSubtitle">Tell us about your harvest to compare nearby mandis</p>
+
+            <form id="cropForm">
+                <label for="farmerName" data-i18n="lblFarmer">Farmer Name</label>
+                <input type="text" id="farmerName" data-i18n-placeholder="phFarmer" placeholder="Enter your name" required>
+
+                <div class="crop-picker-header">
+                    <label for="cropTrigger" id="cropLabel" data-i18n="lblCrop">Crop Name (All 56 Indian Crops)</label>
+                    <span id="selectedCropBadge" class="selected-crop-badge" hidden></span>
+                </div>
+                <div class="combo-wrap" id="cropDropdown">
+                    <input type="hidden" id="cropName" required>
+                    <button
+                        type="button"
+                        id="cropTrigger"
+                        class="combo-trigger"
+                        aria-labelledby="cropLabel"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-controls="cropDropdownList"
+                    >
+                        <span class="combo-value is-placeholder" id="cropTriggerText" data-i18n="optSelectCrop">Select Crop</span>
+                        <span class="combo-arrow" aria-hidden="true">▾</span>
+                    </button>
+                    <div class="combo-panel" id="cropDropdownPanel" hidden>
+                        <div class="combo-search-wrap">
+                            <input
+                                type="search"
+                                id="cropSearch"
+                                class="combo-search"
+                                data-i18n-placeholder="phCropSearch"
+                                placeholder="Search crops (e.g., Turmeric, పసుపు, Cotton...)"
+                                autocomplete="off"
+                                aria-label="Search crops"
+                            >
+                        </div>
+                        <div class="combo-options" id="cropDropdownList" role="listbox" aria-label="All 56 Indian crops"></div>
+                    </div>
+                </div>
+                <small class="field-hint" id="cropCountHint" data-i18n="cropHint">Click the dropdown to view and search all 56 Indian crops.</small>
+
+                <div class="form-row">
+                    <div>
+                        <label for="quantity" data-i18n="lblQty">Quantity (KG)</label>
+                        <input type="number" id="quantity" min="1" max="100000" data-i18n-placeholder="phQty" placeholder="e.g., 1000" required>
+                    </div>
+                    <div>
+                        <label for="quality" data-i18n="lblQuality">Crop Quality</label>
+                        <select id="quality" required>
+                            <option value="" data-i18n="optSelectQuality">Select Quality</option>
+                            <option value="High" data-i18n="qualHigh">High (Premium)</option>
+                            <option value="Medium" data-i18n="qualMedium">Medium (Standard)</option>
+                            <option value="Low" data-i18n="qualLow">Low (Grade B/C)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div>
+                        <label for="stateTrigger" id="stateLabel" data-i18n="lblState">State</label>
+                        <div class="combo-wrap" id="stateDropdown">
+                            <input type="hidden" id="stateSelect" required>
+                            <button
+                                type="button"
+                                id="stateTrigger"
+                                class="combo-trigger"
+                                aria-labelledby="stateLabel"
+                                aria-haspopup="listbox"
+                                aria-expanded="false"
+                                aria-controls="stateDropdownList"
+                            >
+                                <span class="combo-value is-placeholder" id="stateTriggerText" data-i18n="optSelectState">Select State</span>
+                                <span class="combo-arrow" aria-hidden="true">▾</span>
+                            </button>
+                            <div class="combo-panel" id="stateDropdownPanel" hidden>
+                                <div class="combo-search-wrap">
+                                    <input
+                                        type="search"
+                                        id="stateSearch"
+                                        class="combo-search"
+                                        data-i18n-placeholder="phStateSearch"
+                                        placeholder="Search Indian State..."
+                                        autocomplete="off"
+                                        aria-label="Search State"
+                                    >
+                                </div>
+                                <div class="combo-options" id="stateDropdownList" role="listbox" aria-label="Indian States"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="districtTrigger" id="districtLabel" data-i18n="lblDistrict">District</label>
+                        <div class="combo-wrap" id="districtDropdown">
+                            <input type="hidden" id="districtSelect" required>
+                            <button
+                                type="button"
+                                id="districtTrigger"
+                                class="combo-trigger"
+                                aria-labelledby="districtLabel"
+                                aria-haspopup="listbox"
+                                aria-expanded="false"
+                                aria-controls="districtDropdownList"
+                                disabled
+                            >
+                                <span class="combo-value is-placeholder" id="districtTriggerText" data-i18n="optSelectDistrict">Select State first</span>
+                                <span class="combo-arrow" aria-hidden="true">▾</span>
+                            </button>
+                            <div class="combo-panel" id="districtDropdownPanel" hidden>
+                                <div class="combo-search-wrap">
+                                    <input
+                                        type="search"
+                                        id="districtSearch"
+                                        class="combo-search"
+                                        data-i18n-placeholder="phDistrictSearch"
+                                        placeholder="Search District..."
+                                        autocomplete="off"
+                                        aria-label="Search District"
+                                    >
+                                </div>
+                                <div class="combo-options" id="districtDropdownList" role="listbox" aria-label="Districts"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <label for="mandalTrigger" id="mandalLabel" data-i18n="lblMandal">Mandal / Tehsil / Village</label>
+                <div class="combo-wrap" id="mandalDropdown">
+                    <input type="hidden" id="mandalInput" required>
+                    <button
+                        type="button"
+                        id="mandalTrigger"
+                        class="combo-trigger"
+                        aria-labelledby="mandalLabel"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-controls="mandalDropdownList"
+                        disabled
+                    >
+                        <span class="combo-value is-placeholder" id="mandalTriggerText" data-i18n="optSelectMandalFirst">Select District first</span>
+                        <span class="combo-arrow" aria-hidden="true">▾</span>
+                    </button>
+                    <div class="combo-panel" id="mandalDropdownPanel" hidden>
+                        <div class="combo-search-wrap">
+                            <input
+                                type="search"
+                                id="mandalSearch"
+                                class="combo-search"
+                                data-i18n-placeholder="phMandalSearch"
+                                placeholder="Search Mandal / Tehsil..."
+                                autocomplete="off"
+                                aria-label="Search Mandal, Tehsil, or Village"
+                            >
+                        </div>
+                        <div class="combo-options" id="mandalDropdownList" role="listbox" aria-label="Mandals and Tehsils"></div>
+                    </div>
+                </div>
+                <small class="field-hint" id="mandalHint" data-i18n="locationHint">Select your Indian State, then District, then Mandal / Tehsil to compare nearby markets.</small>
+
+                <label for="storage" data-i18n="lblStorage">Storage Capacity (Days)</label>
+                <input type="number" id="storage" min="0" max="180" data-i18n-placeholder="phStorage" placeholder="0 if selling today" required>
+                <small class="field-hint" data-i18n="storageHint">How many days can you safely hold the crop before selling?</small>
+
+                <p id="formError" class="inline-error" role="alert" hidden></p>
+
+                <button type="submit" id="submitFormBtn" class="btn-primary btn-full" data-i18n="findBestMarket">Find Best Market →</button>
+            </form>
+
+            <button type="button" class="btn-secondary btn-full" onclick="showHome()" data-i18n="backHome">← Back to Home</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 4: MARKET RESULTS + AI MANDI ADVISOR -->
+    <section id="marketResults" class="screen">
+        <div class="results-layout">
+            <div class="results-top-bar">
+                <div>
+                    <h2 data-i18n="resultsTitle">📊 Market Comparison</h2>
+                    <p class="subtitle left-align" data-i18n="resultsSubtitle">Ranked by actual net profit after transport, storage, spoilage &amp; mandi fees.</p>
+                </div>
+                <div class="top-actions">
+                    <button type="button" class="btn-secondary" onclick="showForm()" data-i18n="editDetails">← Edit Crop Details</button>
+                    <button type="button" class="btn-ghost" onclick="showHome()" data-i18n="navHome">Home</button>
+                </div>
+            </div>
+
+            <div id="farmerSummary" class="summary-card"></div>
+
+            <div id="insightStrip" class="insight-strip"></div>
+
+            <div class="results-grid">
+                <!-- Left Column: Ranked Mandis & Sell Timing -->
+                <div class="results-column">
+                    <div id="timingSection" class="panel-card" hidden></div>
+
+                    <div class="section-header">
+                        <h3 data-i18n="rankedMandisTitle">Nearby Mandis Ranked by Net Profit (Sell Today)</h3>
+                        <span class="badge-simulated" data-i18n="simulatedBadge">Simulated Demo Data</span>
+                    </div>
+
+                    <div id="resultContent"></div>
+
+                    <button type="button" id="toggleAllMandisBtn" class="btn-ghost btn-full" onclick="toggleAllMandis()" hidden></button>
+
+                    <p class="disclaimer" data-i18n="disclaimerText">
+                        Note: Prices, road distances (when estimated), and logistics rates are simulated demonstration data across Telangana &amp; Andhra Pradesh mandis — not live Agmarknet/eNAM prices. Verify today's yard rate before dispatch.
+                    </p>
+                </div>
+
+                <!-- Right Column: Interactive Bilingual AI Mandi Advisor -->
+                <aside class="advisor-column">
+                    <div class="advisor-panel">
+                        <div class="advisor-header">
+                            <div>
+                                <h3 data-i18n="advisorTitle">🤖 AI Mandi Advisor</h3>
+                                <p class="advisor-sub" data-i18n="advisorSubtitle">Grounded in your exact project calculations</p>
+                            </div>
+                            <span id="advisorSourceBadge" class="badge-ai">Ready</span>
+                        </div>
+
+                        <div class="advisor-cta-row">
+                            <button type="button" id="askAI" class="btn-primary btn-full" data-i18n="getAiRec">✨ Get AI Recommendation</button>
+                        </div>
+
+                        <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+
+                        <div class="quick-prompts">
+                            <p class="quick-prompts-label" data-i18n="quickAskLabel">Quick questions:</p>
+                            <div id="quickPromptChips" class="chip-list"></div>
+                        </div>
+
+                        <form id="advisorChatForm" class="chat-input-form">
+                            <input
+                                type="text"
+                                id="chatInput"
+                                maxlength="1000"
+                                data-i18n-placeholder="chatPlaceholder"
+                                placeholder="Ask in English, తెలుగు, or Tanglish..."
+                                autocomplete="off"
+                            >
+                            <button type="submit" id="sendChatBtn" class="btn-primary" data-i18n="sendBtn">Send</button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-i18n="footerText">© 2026 AgriGuide — Sell Smart, Not Fast | Smart Agricultural Market Assistant</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

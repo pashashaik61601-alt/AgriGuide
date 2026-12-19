@@ -1,0 +1,4287 @@
+{
+  "meta": {
+    "countries": [
+      "India"
+    ],
+    "totalStates": 28,
+    "totalUnionTerritories": 8,
+    "telanganaDistricts": 33,
+    "andhraPradeshDistricts": 28,
+    "note": "Includes all 28 States & 8 UTs, all 33 Telangana districts (with complete official mandals incl. Kamareddy's 25 mandals), all 28 Andhra Pradesh districts (including Markapuram & Polavaram), and mandals/tehsils/taluks for all 268 listed districts nationwide."
+  },
+  "states": [
+    {
+      "code": "TS",
+      "name": "Telangana",
+      "nameTe": "తెలంగాణ",
+      "type": "state",
+      "lat": 17.87,
+      "lng": 79.1,
+      "districts": [
+        {
+          "name": "Adilabad",
+          "lat": 19.6641,
+          "lng": 78.532,
+          "mandals": [
+            "Adilabad Rural",
+            "Adilabad Urban",
+            "Bazarhathnoor",
+            "Bela",
+            "Bheempur",
+            "Boath",
+            "Gadiguda",
+            "Gudihatnoor",
+            "Ichoda",
+            "Indervelly",
+            "Jainath",
+            "Mavala",
+            "Narnoor",
+            "Neradigonda",
+            "Sirikonda",
+            "Talamadugu",
+            "Tamsi",
+            "Utnoor"
+          ]
+        },
+        {
+          "name": "Bhadradri Kothagudem",
+          "lat": 17.554,
+          "lng": 80.6197,
+          "mandals": [
+            "Allapalli",
+            "Annapureddypalli",
+            "Aswapuram",
+            "Aswaraopeta",
+            "Bhadrachalam",
+            "Burgampahad",
+            "Chandrugonda",
+            "Cherla",
+            "Chunchupalle",
+            "Dammapeta",
+            "Dummugudem",
+            "Gundala",
+            "Julurpadu",
+            "Karakagudem",
+            "Kothagudem",
+            "Laxmidevipalli",
+            "Manuguru",
+            "Mulakalapalli",
+            "Palwancha",
+            "Pinapaka",
+            "Sujathanagar",
+            "Tekulapalle",
+            "Yellandu"
+          ]
+        },
+        {
+          "name": "Hanamkonda",
+          "lat": 18.0072,
+          "lng": 79.5584,
+          "mandals": [
+            "Atmakur",
+            "Bheemadevarpalli",
+            "Damera",
+            "Dharmasagar",
+            "Elkathurthy",
+            "Hanamkonda",
+            "Hasanparthy",
+            "Inavole",
+            "Kamalapur",
+            "Kazipet",
+            "Nadikuda",
+            "Parkal",
+            "Shayampet",
+            "Velair"
+          ]
+        },
+        {
+          "name": "Hyderabad",
+          "lat": 17.385,
+          "lng": 78.4867,
+          "mandals": [
+            "Amberpet",
+            "Ameerpet",
+            "Asifnagar",
+            "Bahadurpura",
+            "Bandlaguda",
+            "Charminar",
+            "Golconda",
+            "Himayatnagar",
+            "Khairatabad",
+            "Marredpally",
+            "Musheerabad",
+            "Nampally",
+            "Saidabad",
+            "Secunderabad",
+            "Shaikpet",
+            "Tirumalagiri"
+          ]
+        },
+        {
+          "name": "Jagtial",
+          "lat": 18.7909,
+          "lng": 78.912,
+          "mandals": [
+            "Beerpur",
+            "Bheemaram",
+            "Buggaram",
+            "Dharmapuri",
+            "Endapalli",
+            "Gollapalli",
+            "Ibrahimpatnam",
+            "Jagtial",
+            "Jagtial Rural",
+            "Kathlapur",
+            "Kodimial",
+            "Korutla",
+            "Mallapur",
+            "Mallial",
+            "Medipalli",
+            "Metpalli",
+            "Pegadapalli",
+            "Raikal",
+            "Sarangapur",
+            "Velgatoor"
+          ]
+        },
+        {
+          "name": "Jangaon",
+          "lat": 17.7219,
+          "lng": 79.152,
+          "mandals": [
+            "Bachannapet",
+            "Chilpur",
+            "Devaruppula",
+            "Ghanpur (Station)",
+            "Jangaon",
+            "Kodakandla",
+            "Lingalaghanpur",
+            "Narmetta",
+            "Palakurthy",
+            "Raghunathpally",
+            "Tharigoppula",
+            "Zaffergadh"
+          ]
+        },
+        {
+          "name": "Jayashankar Bhupalpally",
+          "lat": 18.4367,
+          "lng": 79.8602,
+          "mandals": [
+            "Bhupalpally",
+            "Chityal",
+            "Ghanpur (Mulugu)",
+            "Kataram",
+            "Kothapallygori",
+            "Mahadevpur",
+            "Malharrao",
+            "Mogullapally",
+            "Mutharam (Mahadevpur)",
+            "Palimela",
+            "Regonda",
+            "Tekumatla"
+          ]
+        },
+        {
+          "name": "Jogulamba Gadwal",
+          "lat": 16.234,
+          "lng": 77.8,
+          "mandals": [
+            "Alampur",
+            "Dharoor",
+            "Gadwal",
+            "Ghattu",
+            "Ieeja",
+            "Itikyal",
+            "K.T. Doddi",
+            "Maldakal",
+            "Manopad",
+            "Rajoli",
+            "Undavelli",
+            "Waddepalle"
+          ]
+        },
+        {
+          "name": "Kamareddy",
+          "lat": 18.3204,
+          "lng": 78.3422,
+          "mandals": [
+            "Kamareddy",
+            "Bhiknoor",
+            "Bibipet",
+            "Domakonda",
+            "Machareddy",
+            "Rajampet",
+            "Ramareddy",
+            "Sadasivanagar",
+            "Tadwai",
+            "Banswada",
+            "Bichkunda",
+            "Birkoor",
+            "Jukkal",
+            "Madnoor",
+            "Nasrullabad",
+            "Nizamsagar",
+            "Pedda Kodapgal",
+            "Pitlam",
+            "Dongli",
+            "Gandhari",
+            "Lingampet",
+            "Mohammadnagar",
+            "Nagireddypet",
+            "Palwancha",
+            "Yellareddy"
+          ]
+        },
+        {
+          "name": "Karimnagar",
+          "lat": 18.4386,
+          "lng": 79.1288,
+          "mandals": [
+            "Chigurumamidi",
+            "Choppadandi",
+            "Ellandakunta",
+            "Gangadhara",
+            "Ganneruvaram",
+            "Huzurabad",
+            "Jammikunta",
+            "Karimnagar",
+            "Karimnagar Rural",
+            "Kothapally",
+            "Manakondur",
+            "Ramadugu",
+            "Saidapur",
+            "Shankarapatnam",
+            "Thimmapur",
+            "Veenavanka"
+          ]
+        },
+        {
+          "name": "Khammam",
+          "lat": 17.2473,
+          "lng": 80.1514,
+          "mandals": [
+            "Bonakal",
+            "Chintakani",
+            "Enkuru",
+            "Kalluru",
+            "Kamepalli",
+            "Khammam Rural",
+            "Khammam Urban",
+            "Konijerla",
+            "Kusumanchi",
+            "Madhira",
+            "Mudigonda",
+            "Nelakondapalli",
+            "Penuballi",
+            "Raghunadhapalem",
+            "Sathupalli",
+            "Singareni",
+            "Tallada",
+            "Tirumalayapalem",
+            "Vemsoor",
+            "Wyra",
+            "Yerrupalem"
+          ]
+        },
+        {
+          "name": "Komaram Bheem Asifabad",
+          "lat": 19.3578,
+          "lng": 79.2889,
+          "mandals": [
+            "Asifabad",
+            "Bejjur",
+            "Chintalamanepally",
+            "Dahegaon",
+            "Jainoor",
+            "Kagaznagar",
+            "Kerameri",
+            "Kouthala",
+            "Lingapur",
+            "Penchikalpet",
+            "Rebbena",
+            "Sirpur (T)",
+            "Sirpur (U)",
+            "Tiryani",
+            "Wankidi"
+          ]
+        },
+        {
+          "name": "Mahabubabad",
+          "lat": 17.5993,
+          "lng": 80.002,
+          "mandals": [
+            "Bayyaram",
+            "Chinnagudur",
+            "Danthalapalle",
+            "Dornakal",
+            "Gangaram",
+            "Garla",
+            "Gudur",
+            "Kesamudram",
+            "Kothaguda",
+            "Kuravi",
+            "Mahabubabad",
+            "Maripeda",
+            "Narsimhulapet",
+            "Nellikudur",
+            "Peddavangara",
+            "Seerole",
+            "Thorrur"
+          ]
+        },
+        {
+          "name": "Mahabubnagar",
+          "lat": 16.7488,
+          "lng": 78.0035,
+          "mandals": [
+            "Addakal",
+            "Balanagar",
+            "Bhoothpur",
+            "Chinnachintakunta",
+            "Devarkadra",
+            "Gandeed",
+            "Hanwada",
+            "Jadcherla",
+            "Koilkonda",
+            "Koukuntla",
+            "Mahabubnagar Rural",
+            "Mahabubnagar Urban",
+            "Midjil",
+            "Mohammadabad",
+            "Moosapet",
+            "Nawabpet",
+            "Rajapur"
+          ]
+        },
+        {
+          "name": "Mancherial",
+          "lat": 18.8714,
+          "lng": 79.4443,
+          "mandals": [
+            "Bellampalli",
+            "Bheemaram",
+            "Bheemini",
+            "Chennur",
+            "Dandepally",
+            "Hajipur",
+            "Jaipur",
+            "Jannaram",
+            "Kannepally",
+            "Kasipet",
+            "Kotapally",
+            "Luxettipet",
+            "Mancherial",
+            "Mandamarri",
+            "Naspur",
+            "Nennel",
+            "Tandur",
+            "Vemanpally"
+          ]
+        },
+        {
+          "name": "Medak",
+          "lat": 18.0486,
+          "lng": 78.2608,
+          "mandals": [
+            "Alladurg",
+            "Chegunta",
+            "Chilipched",
+            "Havelighanpur",
+            "Kowdipally",
+            "Kulcharam",
+            "Manoharabad",
+            "Masaipet",
+            "Medak",
+            "Narsapur",
+            "Narsingi",
+            "Nizampet",
+            "Papannapet",
+            "Ramayampet",
+            "Regode",
+            "Shankarampet (A)",
+            "Shankarampet (R)",
+            "Shivampet",
+            "Tekmal",
+            "Toopran",
+            "Yeldurthy"
+          ]
+        },
+        {
+          "name": "Medchal-Malkajgiri",
+          "lat": 17.6297,
+          "lng": 78.4814,
+          "mandals": [
+            "Alwal",
+            "Bachupally",
+            "Balanagar",
+            "Dundigal Gandimaisamma",
+            "Ghatkesar",
+            "Kapra",
+            "Keesara",
+            "Kompally",
+            "Kukatpally",
+            "Malkajgiri",
+            "Medchal",
+            "Medipally",
+            "Muduchinthalapally",
+            "Quthbullapur",
+            "Shamirpet",
+            "Uppal"
+          ]
+        },
+        {
+          "name": "Mulugu",
+          "lat": 18.1912,
+          "lng": 79.939,
+          "mandals": [
+            "Eturnagaram",
+            "Govindaraopet",
+            "Kannaigudem",
+            "Mangapet",
+            "Mulugu",
+            "Tadvai",
+            "Venkatapur",
+            "Venkatapuram",
+            "Wazeedu"
+          ]
+        },
+        {
+          "name": "Nagarkurnool",
+          "lat": 16.484,
+          "lng": 78.313,
+          "mandals": [
+            "Achampet",
+            "Amrabad",
+            "Balmoor",
+            "Bijinapally",
+            "Charakonda",
+            "Kalwakurthy",
+            "Kodair",
+            "Kollapur",
+            "Lingal",
+            "Nagarkurnool",
+            "Padra",
+            "Pedda Kothapalle",
+            "Pentlavelli",
+            "Tadoor",
+            "Telkapally",
+            "Thimmajipet",
+            "Uppunuthala",
+            "Urkonda",
+            "Vangoor",
+            "Veldanda"
+          ]
+        },
+        {
+          "name": "Nalgonda",
+          "lat": 17.0575,
+          "lng": 79.2684,
+          "mandals": [
+            "Adavidevulapalli",
+            "Anumula (Halia)",
+            "Chandampeta",
+            "Chandur",
+            "Chinthapally",
+            "Chityal",
+            "Dameracherla",
+            "Devarakonda",
+            "Gattuppal",
+            "Gudipally",
+            "Gundlapally (Dindi)",
+            "Gurrampode",
+            "Kanagal",
+            "Kattangur",
+            "Kethepally",
+            "Kondamallepally",
+            "Madugulapally",
+            "Marriguda",
+            "Miryalaguda",
+            "Munugode",
+            "Nakrekal",
+            "Nalgonda",
+            "Nampally",
+            "Narketpally",
+            "Neredugommu",
+            "Nidmanoor",
+            "Pedda Adiserla Palle",
+            "Peddavoora",
+            "Shaligouraram",
+            "Thipparthy",
+            "Tirumalagiri Sagar",
+            "Tripuraram",
+            "Vemulapally"
+          ]
+        },
+        {
+          "name": "Narayanpet",
+          "lat": 16.7435,
+          "lng": 77.4966,
+          "mandals": [
+            "Damaragidda",
+            "Dhanwada",
+            "Gundumal",
+            "Kosgi",
+            "Kothapally",
+            "Krishna",
+            "Maddur",
+            "Maganoor",
+            "Makthal",
+            "Marikal",
+            "Narayanpet",
+            "Narva",
+            "Utkoor"
+          ]
+        },
+        {
+          "name": "Nirmal",
+          "lat": 19.0964,
+          "lng": 78.343,
+          "mandals": [
+            "Basar",
+            "Bhainsa",
+            "Dasturabad",
+            "Dilawarpur",
+            "Kaddam Peddur",
+            "Khanapur",
+            "Kubeer",
+            "Kuntala",
+            "Laxmanchanda",
+            "Lokeswaram",
+            "Mamada",
+            "Mudhole",
+            "Narsapur (G)",
+            "Nirmal Rural",
+            "Nirmal Urban",
+            "Pembi",
+            "Sarangapur",
+            "Soan",
+            "Tanoor"
+          ]
+        },
+        {
+          "name": "Nizamabad",
+          "lat": 18.6725,
+          "lng": 78.0941,
+          "mandals": [
+            "Aloor",
+            "Armoor",
+            "Balkonda",
+            "Bheemgal",
+            "Bodhan",
+            "Chandur",
+            "Dharpally",
+            "Dichpally",
+            "Donkeshwar",
+            "Indalwai",
+            "Jakranpally",
+            "Kammarpally",
+            "Kotagiri",
+            "Makloor",
+            "Mendora",
+            "Morthad",
+            "Mosra",
+            "Mugpal",
+            "Mupkal",
+            "Nandipet",
+            "Navipet",
+            "Nizamabad North",
+            "Nizamabad Rural",
+            "Nizamabad South",
+            "Pothangal",
+            "Renjal",
+            "Rudrur",
+            "Saloora",
+            "Sirikonda",
+            "Varni",
+            "Velpur",
+            "Yedpally",
+            "Yergatla"
+          ]
+        },
+        {
+          "name": "Peddapalli",
+          "lat": 18.6134,
+          "lng": 79.3736,
+          "mandals": [
+            "Anthergaon",
+            "Dharmaram",
+            "Eligaid",
+            "Julapalli",
+            "Kalvasrirampur",
+            "Kamanpur",
+            "Manthani",
+            "Mutharam (Manthani)",
+            "Odela",
+            "Palakurthy",
+            "Peddapalli",
+            "Ramagiri",
+            "Ramagundam",
+            "Sultanabad"
+          ]
+        },
+        {
+          "name": "Rajanna Sircilla",
+          "lat": 18.3879,
+          "lng": 78.8318,
+          "mandals": [
+            "Boinpalli",
+            "Chandurthi",
+            "Ellanthakunta",
+            "Gambhiraopet",
+            "Konaraopeta",
+            "Mustabad",
+            "Rudrangi",
+            "Sircilla",
+            "Thangallapalli",
+            "Veernapalli",
+            "Vemulawada",
+            "Vemulawada Rural",
+            "Yellareddypet"
+          ]
+        },
+        {
+          "name": "Ranga Reddy",
+          "lat": 17.3,
+          "lng": 78.38,
+          "mandals": [
+            "Abdullapurmet",
+            "Amangal",
+            "Balapur",
+            "Chevella",
+            "Farooqnagar",
+            "Gandipet",
+            "Hayathnagar",
+            "Ibrahimpatnam",
+            "Kadthal",
+            "Kandukur",
+            "Keshampet",
+            "Kondurg",
+            "Kothur",
+            "Madgul",
+            "Maheshwaram",
+            "Manchal",
+            "Moinabad",
+            "Nandigama",
+            "Rajendranagar",
+            "Saroornagar",
+            "Serilingampally",
+            "Shabad",
+            "Shadnagar",
+            "Shamshabad",
+            "Shankarpally",
+            "Talakondapally",
+            "Yacharam"
+          ]
+        },
+        {
+          "name": "Sangareddy",
+          "lat": 17.6194,
+          "lng": 78.0813,
+          "mandals": [
+            "Ameenpur",
+            "Andole",
+            "Chowtakur",
+            "Gummadidala",
+            "Hathnoora",
+            "Jharasangam",
+            "Jinnaram",
+            "Kalher",
+            "Kandi",
+            "Kangti",
+            "Kohir",
+            "Kondapur",
+            "Manoor",
+            "Mogudampally",
+            "Munipally",
+            "Nagalgidda",
+            "Narayankhed",
+            "Nizampet",
+            "Nyalkal",
+            "Patancheru",
+            "Pulkal",
+            "Raikode",
+            "Ramachandrapuram",
+            "Sadasivpet",
+            "Sangareddy",
+            "Sirgapoor",
+            "Vatpally",
+            "Zaheerabad"
+          ]
+        },
+        {
+          "name": "Siddipet",
+          "lat": 18.1018,
+          "lng": 78.852,
+          "mandals": [
+            "Akberpet-Bhoompally",
+            "Akkannapet",
+            "Bejjanki",
+            "Cherial",
+            "Chinnakodur",
+            "Dhoolmitta",
+            "Doultabad",
+            "Dubbaka",
+            "Gajwel",
+            "Husnabad",
+            "Jagdevpur",
+            "Koheda",
+            "Komuravelli",
+            "Kondapak",
+            "Kukunoorpally",
+            "Maddur",
+            "Markook",
+            "Mirdoddi",
+            "Mulug",
+            "Nangnoor",
+            "Narayanaraopet",
+            "Raipole",
+            "Siddipet Rural",
+            "Siddipet Urban",
+            "Toguta",
+            "Wargal"
+          ]
+        },
+        {
+          "name": "Suryapet",
+          "lat": 17.1415,
+          "lng": 79.6236,
+          "mandals": [
+            "Ananthagiri",
+            "Atmakur (S)",
+            "Chilkur",
+            "Chinthalapalem",
+            "Chivvemla",
+            "Garidepally",
+            "Huzurnagar",
+            "Jajireddygudem",
+            "Kodad",
+            "Maddirala",
+            "Mattampally",
+            "Mellachervu",
+            "Mothey",
+            "Munagala",
+            "Nadigudem",
+            "Nagaram",
+            "Neredcherla",
+            "Nuthankal",
+            "Palakeedu",
+            "Penpahad",
+            "Suryapet",
+            "Tirumalagiri",
+            "Thungathurthy"
+          ]
+        },
+        {
+          "name": "Vikarabad",
+          "lat": 17.3364,
+          "lng": 77.9048,
+          "mandals": [
+            "Bantwaram",
+            "Basheerabad",
+            "Bommaraspet",
+            "Chowdapur",
+            "Dharur",
+            "Doma",
+            "Doulthabad",
+            "Dudyal",
+            "Kodangal",
+            "Kotepally",
+            "Kulkacharla",
+            "Marpalle",
+            "Mominpet",
+            "Nawabpet",
+            "Pargi",
+            "Peddemul",
+            "Pudur",
+            "Tandur",
+            "Vikarabad",
+            "Yelal"
+          ]
+        },
+        {
+          "name": "Wanaparthy",
+          "lat": 16.361,
+          "lng": 78.062,
+          "mandals": [
+            "Amarchinta",
+            "Atmakur",
+            "Chinnambavi",
+            "Ghanpur (Khilla)",
+            "Gopalpet",
+            "Kothakota",
+            "Madanapur",
+            "Pangal",
+            "Pebbair",
+            "Peddamandadi",
+            "Revally",
+            "Srirangapur",
+            "Veepanagandla",
+            "Wanaparthy"
+          ]
+        },
+        {
+          "name": "Warangal",
+          "lat": 17.9689,
+          "lng": 79.5941,
+          "mandals": [
+            "Chennaraopet",
+            "Duggondi",
+            "Geesugonda",
+            "Khanapur",
+            "Khila Warangal",
+            "Nallabelly",
+            "Narsampet",
+            "Nekkonda",
+            "Parvathagiri",
+            "Rayaparthy",
+            "Sangem",
+            "Warangal",
+            "Wardhannapet"
+          ]
+        },
+        {
+          "name": "Yadadri Bhuvanagiri",
+          "lat": 17.5152,
+          "lng": 78.8878,
+          "mandals": [
+            "Addaguduru",
+            "Alair",
+            "Atmakur (M)",
+            "Bhoodan Pochampally",
+            "Bhuvanagiri",
+            "Bibinagar",
+            "Bommalaramaram",
+            "Choutuppal",
+            "Gundala",
+            "Motakondur",
+            "Mothkur",
+            "Narayanpur",
+            "Rajapet",
+            "Ramannapet",
+            "Turkapally",
+            "Valigonda",
+            "Yadagirigutta"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AP",
+      "name": "Andhra Pradesh",
+      "nameTe": "ఆంధ్రప్రదేశ్",
+      "type": "state",
+      "lat": 16.2,
+      "lng": 80.2,
+      "districts": [
+        {
+          "name": "Alluri Sitharama Raju",
+          "lat": 18.0833,
+          "lng": 82.6667,
+          "mandals": [
+            "Paderu",
+            "Araku Valley",
+            "Chintapalli",
+            "G. Madugula",
+            "Hukumpeta",
+            "Munchingiputtu"
+          ]
+        },
+        {
+          "name": "Anakapalli",
+          "lat": 17.6913,
+          "lng": 83.0039,
+          "mandals": [
+            "Anakapalli",
+            "Chodavaram",
+            "Kasimkota",
+            "Narsipatnam",
+            "Sabbavaram",
+            "Yelamanchili"
+          ]
+        },
+        {
+          "name": "Ananthapuramu",
+          "lat": 14.6819,
+          "lng": 77.6006,
+          "mandals": [
+            "Anantapur",
+            "Gooty",
+            "Guntakal",
+            "Kalyandurg",
+            "Rayadurg",
+            "Tadipatri",
+            "Uravakonda"
+          ]
+        },
+        {
+          "name": "Annamayya",
+          "lat": 13.5503,
+          "lng": 78.5029,
+          "mandals": [
+            "Madanapalle",
+            "Rayachoti",
+            "Rajampet",
+            "Pileru",
+            "B. Kothakota",
+            "Thamballapalle"
+          ]
+        },
+        {
+          "name": "Bapatla",
+          "lat": 15.9044,
+          "lng": 80.4675,
+          "mandals": [
+            "Bapatla",
+            "Chirala",
+            "Addanki",
+            "Repalle",
+            "Parchur",
+            "Vetapalem"
+          ]
+        },
+        {
+          "name": "Chittoor",
+          "lat": 13.2172,
+          "lng": 79.1003,
+          "mandals": [
+            "Chittoor",
+            "Palamaner",
+            "Kuppam",
+            "Nagari",
+            "Punganur",
+            "Bangarupalem"
+          ]
+        },
+        {
+          "name": "Dr. B.R. Ambedkar Konaseema",
+          "lat": 16.5787,
+          "lng": 82.0061,
+          "mandals": [
+            "Amalapuram",
+            "Kothapeta",
+            "Mandapeta",
+            "Mummidivaram",
+            "Ramachandrapuram",
+            "Razole"
+          ]
+        },
+        {
+          "name": "East Godavari",
+          "lat": 17.0005,
+          "lng": 81.804,
+          "mandals": [
+            "Rajamahendravaram",
+            "Kovvur",
+            "Nidadavole",
+            "Rajanagaram",
+            "Anaparthi",
+            "Korukonda"
+          ]
+        },
+        {
+          "name": "Eluru",
+          "lat": 16.7107,
+          "lng": 81.0952,
+          "mandals": [
+            "Eluru",
+            "Jangareddygudem",
+            "Nuzvid",
+            "Chintalapudi",
+            "Denduluru",
+            "Kaikaluru"
+          ]
+        },
+        {
+          "name": "Guntur",
+          "lat": 16.3067,
+          "lng": 80.4365,
+          "mandals": [
+            "Guntur East",
+            "Guntur West",
+            "Tenali",
+            "Mangalagiri",
+            "Ponnur",
+            "Tadikonda",
+            "Prathipadu",
+            "Phirangipuram"
+          ]
+        },
+        {
+          "name": "Kakinada",
+          "lat": 16.9891,
+          "lng": 82.2475,
+          "mandals": [
+            "Kakinada Urban",
+            "Kakinada Rural",
+            "Peddapuram",
+            "Pithapuram",
+            "Samalkota",
+            "Tuni",
+            "Prathipadu"
+          ]
+        },
+        {
+          "name": "Krishna",
+          "lat": 16.1875,
+          "lng": 81.1389,
+          "mandals": [
+            "Machilipatnam",
+            "Gudivada",
+            "Avanigadda",
+            "Gannavaram",
+            "Pamarru",
+            "Penamaluru"
+          ]
+        },
+        {
+          "name": "Kurnool",
+          "lat": 15.8281,
+          "lng": 78.0373,
+          "mandals": [
+            "Kurnool",
+            "Adoni",
+            "Alur",
+            "Aspari",
+            "Mantralayam",
+            "Pattikonda",
+            "Yemmiganur"
+          ]
+        },
+        {
+          "name": "Markapuram",
+          "lat": 15.7362,
+          "lng": 79.2704,
+          "mandals": [
+            "Markapuram",
+            "Cumbum",
+            "Giddalur",
+            "Kanigiri",
+            "Podili",
+            "Yerragondapalem"
+          ]
+        },
+        {
+          "name": "Nandyal",
+          "lat": 15.4777,
+          "lng": 78.4836,
+          "mandals": [
+            "Nandyal",
+            "Allagadda",
+            "Atmakur",
+            "Banaganapalle",
+            "Dhone",
+            "Koilkuntla",
+            "Nandikotkur"
+          ]
+        },
+        {
+          "name": "NTR",
+          "lat": 16.5062,
+          "lng": 80.648,
+          "mandals": [
+            "Vijayawada Central",
+            "Vijayawada Rural",
+            "Ibrahimpatnam",
+            "Jaggayyapeta",
+            "Mylavaram",
+            "Nandigama",
+            "Tiruvuru"
+          ]
+        },
+        {
+          "name": "Palnadu",
+          "lat": 16.235,
+          "lng": 80.049,
+          "mandals": [
+            "Narasaraopet",
+            "Chilakaluripet",
+            "Gurazala",
+            "Macherla",
+            "Piduguralla",
+            "Sattenapalle",
+            "Vinukonda"
+          ]
+        },
+        {
+          "name": "Parvathipuram Manyam",
+          "lat": 18.7789,
+          "lng": 83.4281,
+          "mandals": [
+            "Parvathipuram",
+            "Palakonda",
+            "Salur",
+            "Kurupam",
+            "Seethampeta"
+          ]
+        },
+        {
+          "name": "Polavaram",
+          "lat": 17.4414,
+          "lng": 81.7784,
+          "mandals": [
+            "Rampachodavaram",
+            "Chintoor",
+            "Devipatnam",
+            "Maredumilli",
+            "Yetapaka"
+          ]
+        },
+        {
+          "name": "Prakasam",
+          "lat": 15.5057,
+          "lng": 80.0499,
+          "mandals": [
+            "Ongole",
+            "Darsi",
+            "Kandukur",
+            "Kondapi",
+            "Singarayakonda"
+          ]
+        },
+        {
+          "name": "SPSR Nellore",
+          "lat": 14.4426,
+          "lng": 79.9865,
+          "mandals": [
+            "Nellore",
+            "Atmakur",
+            "Kavali",
+            "Kovur",
+            "Udayagiri"
+          ]
+        },
+        {
+          "name": "Sri Sathya Sai",
+          "lat": 14.1652,
+          "lng": 77.8117,
+          "mandals": [
+            "Puttaparthi",
+            "Dharmavaram",
+            "Hindupur",
+            "Kadiri",
+            "Madakasira",
+            "Penukonda"
+          ]
+        },
+        {
+          "name": "Srikakulam",
+          "lat": 18.2949,
+          "lng": 83.8938,
+          "mandals": [
+            "Srikakulam",
+            "Amadalavalasa",
+            "Ichchapuram",
+            "Narasannapeta",
+            "Palasa",
+            "Tekkali"
+          ]
+        },
+        {
+          "name": "Tirupati",
+          "lat": 13.6288,
+          "lng": 79.4192,
+          "mandals": [
+            "Tirupati Urban",
+            "Tirupati Rural",
+            "Chandragiri",
+            "Gudur",
+            "Naidupeta",
+            "Srikalahasti",
+            "Sullurpeta"
+          ]
+        },
+        {
+          "name": "Visakhapatnam",
+          "lat": 17.6868,
+          "lng": 83.2185,
+          "mandals": [
+            "Visakhapatnam",
+            "Bheemunipatnam",
+            "Gajuwaka",
+            "Pendurthi",
+            "Anandapuram"
+          ]
+        },
+        {
+          "name": "Vizianagaram",
+          "lat": 18.1067,
+          "lng": 83.3956,
+          "mandals": [
+            "Vizianagaram",
+            "Bobbili",
+            "Cheepurupalli",
+            "Gajapathinagaram",
+            "Nellimarla",
+            "Srungavarapukota"
+          ]
+        },
+        {
+          "name": "West Godavari",
+          "lat": 16.5449,
+          "lng": 81.5212,
+          "mandals": [
+            "Bhimavaram",
+            "Narasapuram",
+            "Palakollu",
+            "Tanuku",
+            "Tadepalligudem",
+            "Undi"
+          ]
+        },
+        {
+          "name": "YSR Kadapa",
+          "lat": 14.4673,
+          "lng": 78.8242,
+          "mandals": [
+            "Kadapa",
+            "Badvel",
+            "Jammalamadugu",
+            "Mydukur",
+            "Proddatur",
+            "Pulivendula"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arunachal Pradesh",
+      "type": "state",
+      "lat": 27.1,
+      "lng": 93.61,
+      "districts": [
+        {
+          "name": "Itanagar (Papum Pare)",
+          "lat": 27.0844,
+          "lng": 93.6053,
+          "mandals": [
+            "Itanagar",
+            "Naharlagun",
+            "Doimukh",
+            "Sagalee",
+            "Banderdewa",
+            "Kimin",
+            "Balijan"
+          ]
+        },
+        {
+          "name": "Tawang",
+          "lat": 27.5861,
+          "lng": 91.8594,
+          "mandals": [
+            "Tawang",
+            "Lumla",
+            "Jang",
+            "Mukto",
+            "Zemithang",
+            "Bongkhar"
+          ]
+        },
+        {
+          "name": "West Kameng",
+          "lat": 27.265,
+          "lng": 92.425,
+          "mandals": [
+            "Bomdila",
+            "Dirang",
+            "Kalaktang",
+            "Rupa",
+            "Singchung",
+            "Bhalukpong"
+          ]
+        },
+        {
+          "name": "East Siang",
+          "lat": 28.066,
+          "lng": 95.326,
+          "mandals": [
+            "Pasighat",
+            "Ruksin",
+            "Mebo",
+            "Sille-Oyan",
+            "Bilat"
+          ]
+        },
+        {
+          "name": "Lower Subansiri",
+          "lat": 27.543,
+          "lng": 93.835,
+          "mandals": [
+            "Ziro",
+            "Old Ziro",
+            "Hapoli",
+            "Yazali",
+            "Yachuli",
+            "Pistana"
+          ]
+        },
+        {
+          "name": "Lohit",
+          "lat": 27.916,
+          "lng": 96.166,
+          "mandals": [
+            "Tezu",
+            "Sunpura",
+            "Wakro",
+            "Namsai",
+            "Lathao"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AS",
+      "name": "Assam",
+      "type": "state",
+      "lat": 26.14,
+      "lng": 91.73,
+      "districts": [
+        {
+          "name": "Kamrup Metropolitan (Guwahati)",
+          "lat": 26.1445,
+          "lng": 91.7362,
+          "mandals": [
+            "Dispur",
+            "Guwahati",
+            "Azara",
+            "Sonapur",
+            "Chandrapur",
+            "North Guwahati"
+          ]
+        },
+        {
+          "name": "Dibrugarh",
+          "lat": 27.4728,
+          "lng": 94.912,
+          "mandals": [
+            "Dibrugarh East",
+            "Dibrugarh West",
+            "Chabua",
+            "Moran",
+            "Naharkatiya",
+            "Tingkhong",
+            "Tengakhat"
+          ]
+        },
+        {
+          "name": "Jorhat",
+          "lat": 26.7509,
+          "lng": 94.2037,
+          "mandals": [
+            "Jorhat East",
+            "Jorhat West",
+            "Teok",
+            "Titabor",
+            "Mariani"
+          ]
+        },
+        {
+          "name": "Nagaon",
+          "lat": 26.3464,
+          "lng": 92.684,
+          "mandals": [
+            "Nagaon",
+            "Raha",
+            "Kampur",
+            "Kaliabor",
+            "Samaguri",
+            "Rupahi",
+            "Dhing"
+          ]
+        },
+        {
+          "name": "Cachar (Silchar)",
+          "lat": 24.8333,
+          "lng": 92.7789,
+          "mandals": [
+            "Silchar",
+            "Sonai",
+            "Lakhipur",
+            "Udharbond",
+            "Katigorah"
+          ]
+        },
+        {
+          "name": "Barpeta",
+          "lat": 26.3216,
+          "lng": 91.0044,
+          "mandals": [
+            "Barpeta",
+            "Sarthebari",
+            "Kalgachia",
+            "Baghbar",
+            "Chenga",
+            "Barnagar"
+          ]
+        },
+        {
+          "name": "Sonitpur (Tezpur)",
+          "lat": 26.6528,
+          "lng": 92.7926,
+          "mandals": [
+            "Tezpur",
+            "Dhekiajuli",
+            "Chariduar",
+            "Naduar",
+            "Thelamara"
+          ]
+        },
+        {
+          "name": "Sivasagar",
+          "lat": 26.9826,
+          "lng": 94.6425,
+          "mandals": [
+            "Sivasagar",
+            "Nazira",
+            "Amguri",
+            "Demow",
+            "Sonari"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "Bihar",
+      "type": "state",
+      "lat": 25.59,
+      "lng": 85.13,
+      "districts": [
+        {
+          "name": "Patna",
+          "lat": 25.5941,
+          "lng": 85.1376,
+          "mandals": [
+            "Patna Sadar",
+            "Danapur",
+            "Phulwari Sharif",
+            "Barh",
+            "Masaurhi",
+            "Bihta",
+            "Fatuha",
+            "Mokama",
+            "Paliganj"
+          ]
+        },
+        {
+          "name": "Gaya",
+          "lat": 24.7914,
+          "lng": 85.0002,
+          "mandals": [
+            "Gaya Town",
+            "Bodh Gaya",
+            "Sherghati",
+            "Tekari",
+            "Belaganj",
+            "Wazirganj",
+            "Dobhi"
+          ]
+        },
+        {
+          "name": "Muzaffarpur",
+          "lat": 26.1209,
+          "lng": 85.3647,
+          "mandals": [
+            "Musahri",
+            "Kanti",
+            "Kurhani",
+            "Motipur",
+            "Sakra",
+            "Saraiya",
+            "Minapur",
+            "Bochaha"
+          ]
+        },
+        {
+          "name": "Bhagalpur",
+          "lat": 25.2425,
+          "lng": 86.9842,
+          "mandals": [
+            "Jagdishpur",
+            "Nathnagar",
+            "Sabour",
+            "Kahalgaon",
+            "Naugachhia",
+            "Sultanganj",
+            "Pirpainti"
+          ]
+        },
+        {
+          "name": "Darbhanga",
+          "lat": 26.1542,
+          "lng": 85.8918,
+          "mandals": [
+            "Darbhanga Sadar",
+            "Bahadurpur",
+            "Benipur",
+            "Jale",
+            "Keoti",
+            "Singhwara",
+            "Biraul"
+          ]
+        },
+        {
+          "name": "Purnia",
+          "lat": 25.7771,
+          "lng": 87.4753,
+          "mandals": [
+            "Purnia East",
+            "Banmankhi",
+            "Dhamdaha",
+            "Kasba",
+            "Baisi",
+            "Rupauli",
+            "Bhawanipur"
+          ]
+        },
+        {
+          "name": "Nalanda",
+          "lat": 25.1982,
+          "lng": 85.5149,
+          "mandals": [
+            "Bihar Sharif",
+            "Rajgir",
+            "Hilsa",
+            "Islampur",
+            "Silao",
+            "Ekangarsarai",
+            "Harnaut"
+          ]
+        },
+        {
+          "name": "Rohtas",
+          "lat": 24.9488,
+          "lng": 84.0167,
+          "mandals": [
+            "Sasaram",
+            "Dehri",
+            "Bikramganj",
+            "Kargahar",
+            "Kochas",
+            "Nokha",
+            "Chenari"
+          ]
+        },
+        {
+          "name": "Samastipur",
+          "lat": 25.863,
+          "lng": 85.781,
+          "mandals": [
+            "Samastipur",
+            "Rosera",
+            "Dalsinghsarai",
+            "Pusa",
+            "Tajpur",
+            "Kalyanpur",
+            "Ujiarpur"
+          ]
+        },
+        {
+          "name": "East Champaran",
+          "lat": 26.6469,
+          "lng": 84.9089,
+          "mandals": [
+            "Motihari",
+            "Raxaul",
+            "Areraj",
+            "Chakia",
+            "Dhaka",
+            "Pakridayal",
+            "Sugauli"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CG",
+      "name": "Chhattisgarh",
+      "type": "state",
+      "lat": 21.25,
+      "lng": 81.62,
+      "districts": [
+        {
+          "name": "Raipur",
+          "lat": 21.2514,
+          "lng": 81.6296,
+          "mandals": [
+            "Raipur",
+            "Arang",
+            "Abhanpur",
+            "Tilda",
+            "Kharora",
+            "Dharsiwa"
+          ]
+        },
+        {
+          "name": "Bilaspur",
+          "lat": 22.0797,
+          "lng": 82.1409,
+          "mandals": [
+            "Bilaspur",
+            "Kota",
+            "Takhatpur",
+            "Masturi",
+            "Bilha",
+            "Ratanpur"
+          ]
+        },
+        {
+          "name": "Durg",
+          "lat": 21.1904,
+          "lng": 81.2849,
+          "mandals": [
+            "Durg",
+            "Patan",
+            "Dhamdha",
+            "Bhilai Nagar",
+            "Ahiwara"
+          ]
+        },
+        {
+          "name": "Bastar (Jagdalpur)",
+          "lat": 19.0785,
+          "lng": 82.0218,
+          "mandals": [
+            "Jagdalpur",
+            "Bastar",
+            "Bakawand",
+            "Lohandiguda",
+            "Tokapal",
+            "Darbha"
+          ]
+        },
+        {
+          "name": "Rajnandgaon",
+          "lat": 21.097,
+          "lng": 81.0287,
+          "mandals": [
+            "Rajnandgaon",
+            "Dongargarh",
+            "Dongargaon",
+            "Chhuria",
+            "Chhuikhadan",
+            "Khairagarh"
+          ]
+        },
+        {
+          "name": "Dhamtari",
+          "lat": 20.7072,
+          "lng": 81.548,
+          "mandals": [
+            "Dhamtari",
+            "Kurud",
+            "Magarlod",
+            "Nagri",
+            "Bhakhara"
+          ]
+        },
+        {
+          "name": "Korba",
+          "lat": 22.3595,
+          "lng": 82.7501,
+          "mandals": [
+            "Korba",
+            "Katghora",
+            "Pali",
+            "Podi Uproda",
+            "Kartala"
+          ]
+        },
+        {
+          "name": "Surguja",
+          "lat": 23.118,
+          "lng": 83.195,
+          "mandals": [
+            "Ambikapur",
+            "Sitapur",
+            "Lakhanpur",
+            "Lundra",
+            "Udaypur",
+            "Batauli",
+            "Mainpat"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Goa",
+      "type": "state",
+      "lat": 15.49,
+      "lng": 73.82,
+      "districts": [
+        {
+          "name": "North Goa (Panaji)",
+          "lat": 15.4909,
+          "lng": 73.8278,
+          "mandals": [
+            "Tiswadi",
+            "Bardez",
+            "Bicholim",
+            "Pernem",
+            "Ponda",
+            "Sattari"
+          ]
+        },
+        {
+          "name": "South Goa (Margao)",
+          "lat": 15.2832,
+          "lng": 73.9862,
+          "mandals": [
+            "Salcete",
+            "Mormugao",
+            "Quepem",
+            "Sanguem",
+            "Canacona",
+            "Dharbandora"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GJ",
+      "name": "Gujarat",
+      "type": "state",
+      "lat": 22.3,
+      "lng": 72.15,
+      "districts": [
+        {
+          "name": "Ahmedabad",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "mandals": [
+            "Ahmedabad City",
+            "Daskroi",
+            "Sanand",
+            "Dholka",
+            "Bavla",
+            "Dhandhuka",
+            "Viramgam",
+            "Mandal"
+          ]
+        },
+        {
+          "name": "Mehsana (Unjha)",
+          "lat": 23.8037,
+          "lng": 72.391,
+          "mandals": [
+            "Mehsana",
+            "Unjha",
+            "Visnagar",
+            "Vadnagar",
+            "Kadi",
+            "Vijapur",
+            "Becharaji",
+            "Kheralu"
+          ]
+        },
+        {
+          "name": "Surat",
+          "lat": 21.1702,
+          "lng": 72.8311,
+          "mandals": [
+            "Surat City",
+            "Chorasi",
+            "Olpad",
+            "Kamrej",
+            "Bardoli",
+            "Mandvi",
+            "Mangrol",
+            "Mahuva",
+            "Palsana"
+          ]
+        },
+        {
+          "name": "Rajkot",
+          "lat": 22.3039,
+          "lng": 70.8022,
+          "mandals": [
+            "Rajkot",
+            "Gondal",
+            "Jetpur",
+            "Dhoraji",
+            "Jasdan",
+            "Lodhika",
+            "Upleta",
+            "Kotda Sangani"
+          ]
+        },
+        {
+          "name": "Vadodara",
+          "lat": 22.3072,
+          "lng": 73.1812,
+          "mandals": [
+            "Vadodara",
+            "Padra",
+            "Karjan",
+            "Savli",
+            "Waghodia",
+            "Dabhoi",
+            "Shinor",
+            "Desar"
+          ]
+        },
+        {
+          "name": "Junagadh",
+          "lat": 21.5222,
+          "lng": 70.4579,
+          "mandals": [
+            "Junagadh",
+            "Keshod",
+            "Mangrol",
+            "Manavadar",
+            "Vanthali",
+            "Visavadar",
+            "Bhesan",
+            "Malia Hatina"
+          ]
+        },
+        {
+          "name": "Banaskantha",
+          "lat": 24.1724,
+          "lng": 72.4346,
+          "mandals": [
+            "Palanpur",
+            "Deesa",
+            "Tharad",
+            "Dhanera",
+            "Vav",
+            "Danta",
+            "Vadgam",
+            "Bhabhar"
+          ]
+        },
+        {
+          "name": "Bhavnagar",
+          "lat": 21.7645,
+          "lng": 72.1519,
+          "mandals": [
+            "Bhavnagar",
+            "Mahuva",
+            "Palitana",
+            "Sihor",
+            "Talaja",
+            "Gariadhar",
+            "Ghogha",
+            "Umrala"
+          ]
+        },
+        {
+          "name": "Amreli",
+          "lat": 21.6015,
+          "lng": 71.2204,
+          "mandals": [
+            "Amreli",
+            "Savarkundla",
+            "Rajula",
+            "Dhari",
+            "Babra",
+            "Bagasara",
+            "Lathi",
+            "Lilia"
+          ]
+        },
+        {
+          "name": "Kutch (Bhuj)",
+          "lat": 23.242,
+          "lng": 69.6669,
+          "mandals": [
+            "Bhuj",
+            "Gandhidham",
+            "Anjar",
+            "Mundra",
+            "Mandvi",
+            "Nakhatrana",
+            "Rapar",
+            "Bhachau"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "Haryana",
+      "type": "state",
+      "lat": 29.05,
+      "lng": 76.08,
+      "districts": [
+        {
+          "name": "Karnal",
+          "lat": 29.6857,
+          "lng": 76.9905,
+          "mandals": [
+            "Karnal",
+            "Gharaunda",
+            "Assandh",
+            "Indri",
+            "Nilokheri",
+            "Nissing"
+          ]
+        },
+        {
+          "name": "Ambala",
+          "lat": 30.3782,
+          "lng": 76.7767,
+          "mandals": [
+            "Ambala",
+            "Ambala Cantt",
+            "Barara",
+            "Naraingarh",
+            "Saha"
+          ]
+        },
+        {
+          "name": "Hisar",
+          "lat": 29.1492,
+          "lng": 75.7217,
+          "mandals": [
+            "Hisar",
+            "Hansi",
+            "Barwala",
+            "Narnaund",
+            "Adampur",
+            "Uklana"
+          ]
+        },
+        {
+          "name": "Kurukshetra",
+          "lat": 29.9695,
+          "lng": 76.8783,
+          "mandals": [
+            "Thanesar",
+            "Pehowa",
+            "Shahabad",
+            "Ladwa",
+            "Babain"
+          ]
+        },
+        {
+          "name": "Sirsa",
+          "lat": 29.5349,
+          "lng": 75.0289,
+          "mandals": [
+            "Sirsa",
+            "Dabwali",
+            "Ellenabad",
+            "Rania",
+            "Kalanwali",
+            "Nathusari Chopta"
+          ]
+        },
+        {
+          "name": "Rohtak",
+          "lat": 28.8955,
+          "lng": 76.6066,
+          "mandals": [
+            "Rohtak",
+            "Meham",
+            "Sampla",
+            "Kalanaur",
+            "Lakhan Majra"
+          ]
+        },
+        {
+          "name": "Sonipat",
+          "lat": 28.9931,
+          "lng": 77.0151,
+          "mandals": [
+            "Sonipat",
+            "Ganaur",
+            "Gohana",
+            "Kharkhoda",
+            "Rai"
+          ]
+        },
+        {
+          "name": "Gurugram",
+          "lat": 28.4595,
+          "lng": 77.0266,
+          "mandals": [
+            "Gurugram",
+            "Sohna",
+            "Pataudi",
+            "Farrukhnagar",
+            "Manesar"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "HP",
+      "name": "Himachal Pradesh",
+      "type": "state",
+      "lat": 31.1,
+      "lng": 77.17,
+      "districts": [
+        {
+          "name": "Shimla",
+          "lat": 31.1048,
+          "lng": 77.1734,
+          "mandals": [
+            "Shimla Urban",
+            "Shimla Rural",
+            "Theog",
+            "Rohru",
+            "Rampur",
+            "Chopal",
+            "Jubbal",
+            "Kotkhai"
+          ]
+        },
+        {
+          "name": "Kangra",
+          "lat": 32.0998,
+          "lng": 76.2691,
+          "mandals": [
+            "Dharamshala",
+            "Palampur",
+            "Kangra",
+            "Nurpur",
+            "Baijnath",
+            "Dehra Gopipur",
+            "Jawali"
+          ]
+        },
+        {
+          "name": "Kullu",
+          "lat": 31.9579,
+          "lng": 77.1095,
+          "mandals": [
+            "Kullu",
+            "Manali",
+            "Bhuntar",
+            "Banjar",
+            "Anni",
+            "Nirmand"
+          ]
+        },
+        {
+          "name": "Mandi",
+          "lat": 31.5892,
+          "lng": 76.9182,
+          "mandals": [
+            "Mandi",
+            "Sundernagar",
+            "Jogindernagar",
+            "Sarkaghat",
+            "Karsog",
+            "Chachyot",
+            "Balh"
+          ]
+        },
+        {
+          "name": "Solan",
+          "lat": 30.9045,
+          "lng": 77.0967,
+          "mandals": [
+            "Solan",
+            "Arki",
+            "Baddi",
+            "Kasauli",
+            "Nalagarh",
+            "Kandaghat"
+          ]
+        },
+        {
+          "name": "Kinnaur",
+          "lat": 31.6512,
+          "lng": 78.475,
+          "mandals": [
+            "Kalpa",
+            "Pooh",
+            "Nichar",
+            "Sangla",
+            "Moorang"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "JH",
+      "name": "Jharkhand",
+      "type": "state",
+      "lat": 23.34,
+      "lng": 85.3,
+      "districts": [
+        {
+          "name": "Ranchi",
+          "lat": 23.3441,
+          "lng": 85.3096,
+          "mandals": [
+            "Ranchi",
+            "Kanke",
+            "Namkum",
+            "Ratu",
+            "Ormanjhi",
+            "Bundu",
+            "Tamar",
+            "Mandar"
+          ]
+        },
+        {
+          "name": "Dhanbad",
+          "lat": 23.7957,
+          "lng": 86.4304,
+          "mandals": [
+            "Dhanbad",
+            "Jharia",
+            "Baghmara",
+            "Govindpur",
+            "Nirsa",
+            "Topchanchi",
+            "Tundi"
+          ]
+        },
+        {
+          "name": "East Singhbhum (Jamshedpur)",
+          "lat": 22.8046,
+          "lng": 86.2029,
+          "mandals": [
+            "Golmuri-cum-Jugsalai",
+            "Ghatshila",
+            "Baharagora",
+            "Chakulia",
+            "Potka",
+            "Patamda"
+          ]
+        },
+        {
+          "name": "Hazaribagh",
+          "lat": 23.9925,
+          "lng": 85.3637,
+          "mandals": [
+            "Hazaribagh",
+            "Barhi",
+            "Ichak",
+            "Barkagaon",
+            "Katkamsandi",
+            "Bishnugarh",
+            "Chouparan"
+          ]
+        },
+        {
+          "name": "Bokaro",
+          "lat": 23.6693,
+          "lng": 86.1511,
+          "mandals": [
+            "Chas",
+            "Bermo",
+            "Gomia",
+            "Chandankiyari",
+            "Jaridih",
+            "Kasmar",
+            "Peterwar"
+          ]
+        },
+        {
+          "name": "Dumka",
+          "lat": 24.2678,
+          "lng": 87.2486,
+          "mandals": [
+            "Dumka",
+            "Jama",
+            "Jarmundi",
+            "Masalia",
+            "Ranishwar",
+            "Shikaripara",
+            "Saraiyahat"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "KA",
+      "name": "Karnataka",
+      "type": "state",
+      "lat": 14.52,
+      "lng": 75.71,
+      "districts": [
+        {
+          "name": "Bengaluru Urban",
+          "lat": 12.9716,
+          "lng": 77.5946,
+          "mandals": [
+            "Bengaluru North",
+            "Bengaluru South",
+            "Bengaluru East",
+            "Yelahanka",
+            "Anekal"
+          ]
+        },
+        {
+          "name": "Kolar",
+          "lat": 13.1363,
+          "lng": 78.1292,
+          "mandals": [
+            "Kolar",
+            "Bangarapet",
+            "KGF",
+            "Malur",
+            "Mulbagal",
+            "Srinivaspur"
+          ]
+        },
+        {
+          "name": "Mysuru",
+          "lat": 12.2958,
+          "lng": 76.6394,
+          "mandals": [
+            "Mysuru",
+            "Nanjangud",
+            "Hunsur",
+            "T. Narasipura",
+            "Periyapatna",
+            "K.R. Nagar",
+            "H.D. Kote"
+          ]
+        },
+        {
+          "name": "Dharwad (Hubballi)",
+          "lat": 15.3647,
+          "lng": 75.124,
+          "mandals": [
+            "Hubballi",
+            "Dharwad",
+            "Kalghatgi",
+            "Kundgol",
+            "Navalgund",
+            "Alnavar"
+          ]
+        },
+        {
+          "name": "Belagavi",
+          "lat": 15.8497,
+          "lng": 74.4977,
+          "mandals": [
+            "Belagavi",
+            "Gokak",
+            "Athani",
+            "Chikkodi",
+            "Bailhongal",
+            "Savadatti",
+            "Ramdurg",
+            "Khanapur"
+          ]
+        },
+        {
+          "name": "Kalaburagi",
+          "lat": 17.3297,
+          "lng": 76.8343,
+          "mandals": [
+            "Kalaburagi",
+            "Aland",
+            "Afzalpur",
+            "Chincholi",
+            "Chittapur",
+            "Jewargi",
+            "Sedam",
+            "Shahabad"
+          ]
+        },
+        {
+          "name": "Bidar",
+          "lat": 17.9104,
+          "lng": 77.5199,
+          "mandals": [
+            "Bidar",
+            "Basavakalyan",
+            "Bhalki",
+            "Humnabad",
+            "Aurad",
+            "Chitguppa"
+          ]
+        },
+        {
+          "name": "Raichur",
+          "lat": 16.212,
+          "lng": 77.3439,
+          "mandals": [
+            "Raichur",
+            "Sindhanur",
+            "Manvi",
+            "Deodurga",
+            "Lingsugur",
+            "Maski",
+            "Sirwar"
+          ]
+        },
+        {
+          "name": "Ballari",
+          "lat": 15.1394,
+          "lng": 76.9214,
+          "mandals": [
+            "Ballari",
+            "Siruguppa",
+            "Sandur",
+            "Kampli",
+            "Kurugodu"
+          ]
+        },
+        {
+          "name": "Davanagere",
+          "lat": 14.4644,
+          "lng": 75.9218,
+          "mandals": [
+            "Davanagere",
+            "Harihar",
+            "Channagiri",
+            "Honnali",
+            "Jagalur",
+            "Nyamati"
+          ]
+        },
+        {
+          "name": "Mandya",
+          "lat": 12.5218,
+          "lng": 76.8951,
+          "mandals": [
+            "Mandya",
+            "Maddur",
+            "Malavalli",
+            "Pandavapura",
+            "Srirangapatna",
+            "K.R. Pet",
+            "Nagamangala"
+          ]
+        },
+        {
+          "name": "Shivamogga",
+          "lat": 13.9299,
+          "lng": 75.5681,
+          "mandals": [
+            "Shivamogga",
+            "Bhadravathi",
+            "Sagar",
+            "Shikaripura",
+            "Sorab",
+            "Thirthahalli",
+            "Hosanagara"
+          ]
+        },
+        {
+          "name": "Kodagu (Coorg)",
+          "lat": 12.4244,
+          "lng": 75.7382,
+          "mandals": [
+            "Madikeri",
+            "Somwarpet",
+            "Virajpet",
+            "Kushalnagar",
+            "Ponnampet"
+          ]
+        },
+        {
+          "name": "Chikkamagaluru",
+          "lat": 13.3161,
+          "lng": 75.772,
+          "mandals": [
+            "Chikkamagaluru",
+            "Kadur",
+            "Tarikere",
+            "Mudigere",
+            "Koppa",
+            "N.R. Pura",
+            "Sringeri"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "KL",
+      "name": "Kerala",
+      "type": "state",
+      "lat": 10.85,
+      "lng": 76.27,
+      "districts": [
+        {
+          "name": "Ernakulam (Kochi)",
+          "lat": 9.9312,
+          "lng": 76.2673,
+          "mandals": [
+            "Kanayannur",
+            "Kochi",
+            "Aluva",
+            "Paravur",
+            "Kunnathunad",
+            "Muvattupuzha",
+            "Kothamangalam"
+          ]
+        },
+        {
+          "name": "Thiruvananthapuram",
+          "lat": 8.5241,
+          "lng": 76.9366,
+          "mandals": [
+            "Thiruvananthapuram",
+            "Neyyattinkara",
+            "Nedumangad",
+            "Chirayinkeezhu",
+            "Varkala",
+            "Kattakada"
+          ]
+        },
+        {
+          "name": "Kozhikode",
+          "lat": 11.2588,
+          "lng": 75.7804,
+          "mandals": [
+            "Kozhikode",
+            "Vatakara",
+            "Koyilandy",
+            "Thamarassery"
+          ]
+        },
+        {
+          "name": "Thrissur",
+          "lat": 10.5276,
+          "lng": 76.2144,
+          "mandals": [
+            "Thrissur",
+            "Mukundapuram",
+            "Chalakudy",
+            "Chavakkad",
+            "Kodungallur",
+            "Thalapilly",
+            "Kunnamkulam"
+          ]
+        },
+        {
+          "name": "Idukki",
+          "lat": 9.8494,
+          "lng": 76.9806,
+          "mandals": [
+            "Thodupuzha",
+            "Udumbanchola",
+            "Devikulam",
+            "Peerumade",
+            "Idukki"
+          ]
+        },
+        {
+          "name": "Wayanad",
+          "lat": 11.6854,
+          "lng": 76.132,
+          "mandals": [
+            "Vythiri",
+            "Sulthan Bathery",
+            "Mananthavady"
+          ]
+        },
+        {
+          "name": "Palakkad",
+          "lat": 10.7867,
+          "lng": 76.6548,
+          "mandals": [
+            "Palakkad",
+            "Alathur",
+            "Chittur",
+            "Ottappalam",
+            "Pattambi",
+            "Mannarkkad",
+            "Attappadi"
+          ]
+        },
+        {
+          "name": "Kottayam",
+          "lat": 9.5916,
+          "lng": 76.5222,
+          "mandals": [
+            "Kottayam",
+            "Changanassery",
+            "Vaikom",
+            "Meenachil",
+            "Kanjirappally"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MP",
+      "name": "Madhya Pradesh",
+      "type": "state",
+      "lat": 22.97,
+      "lng": 78.65,
+      "districts": [
+        {
+          "name": "Indore",
+          "lat": 22.7196,
+          "lng": 75.8577,
+          "mandals": [
+            "Indore",
+            "Mhow (Dr. Ambedkar Nagar)",
+            "Sanwer",
+            "Depalpur",
+            "Hatod",
+            "Rau"
+          ]
+        },
+        {
+          "name": "Bhopal",
+          "lat": 23.2599,
+          "lng": 77.4126,
+          "mandals": [
+            "Huzur",
+            "Berasia",
+            "Kolar"
+          ]
+        },
+        {
+          "name": "Ujjain",
+          "lat": 23.1765,
+          "lng": 75.7885,
+          "mandals": [
+            "Ujjain",
+            "Nagda",
+            "Barnagar",
+            "Khachrod",
+            "Mahidpur",
+            "Tarana",
+            "Ghatiya"
+          ]
+        },
+        {
+          "name": "Jabalpur",
+          "lat": 23.1815,
+          "lng": 79.9864,
+          "mandals": [
+            "Jabalpur",
+            "Sihora",
+            "Patan",
+            "Panagar",
+            "Shahpura",
+            "Kundam",
+            "Majholi"
+          ]
+        },
+        {
+          "name": "Gwalior",
+          "lat": 26.2183,
+          "lng": 78.1828,
+          "mandals": [
+            "Gwalior",
+            "Dabra",
+            "Bhitarwar",
+            "Chinor",
+            "Morar"
+          ]
+        },
+        {
+          "name": "Sehore",
+          "lat": 23.2032,
+          "lng": 77.0844,
+          "mandals": [
+            "Sehore",
+            "Ashta",
+            "Ichhawar",
+            "Nasrullaganj",
+            "Budni",
+            "Rehti",
+            "Shyampur"
+          ]
+        },
+        {
+          "name": "Mandsaur",
+          "lat": 24.0768,
+          "lng": 75.0693,
+          "mandals": [
+            "Mandsaur",
+            "Malhargarh",
+            "Sitamau",
+            "Garoth",
+            "Bhanpura",
+            "Shamgarh",
+            "Daloda"
+          ]
+        },
+        {
+          "name": "Dewas",
+          "lat": 22.9676,
+          "lng": 76.0534,
+          "mandals": [
+            "Dewas",
+            "Sonkatch",
+            "Bagli",
+            "Kannod",
+            "Khategaon",
+            "Tonk Khurd",
+            "Hatpipliya"
+          ]
+        },
+        {
+          "name": "Sagar",
+          "lat": 23.8388,
+          "lng": 78.7378,
+          "mandals": [
+            "Sagar",
+            "Khurai",
+            "Bina",
+            "Rehli",
+            "Banda",
+            "Garhakota",
+            "Deori"
+          ]
+        },
+        {
+          "name": "Chhindwara",
+          "lat": 22.0574,
+          "lng": 78.9382,
+          "mandals": [
+            "Chhindwara",
+            "Parasia",
+            "Junnardeo",
+            "Tamia",
+            "Amarwara",
+            "Chourai",
+            "Mohkhed"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MH",
+      "name": "Maharashtra",
+      "type": "state",
+      "lat": 19.75,
+      "lng": 75.71,
+      "districts": [
+        {
+          "name": "Nashik (Lasalgaon)",
+          "lat": 20.1419,
+          "lng": 74.2297,
+          "mandals": [
+            "Nashik",
+            "Niphad",
+            "Lasalgaon",
+            "Malegaon",
+            "Sinnar",
+            "Dindori",
+            "Igatpuri",
+            "Yeola",
+            "Nandgaon",
+            "Chandwad"
+          ]
+        },
+        {
+          "name": "Pune",
+          "lat": 18.5204,
+          "lng": 73.8567,
+          "mandals": [
+            "Pune City",
+            "Haveli",
+            "Baramati",
+            "Junnar",
+            "Ambegaon",
+            "Khed",
+            "Maval",
+            "Mulshi",
+            "Shirur",
+            "Daund",
+            "Indapur"
+          ]
+        },
+        {
+          "name": "Mumbai Suburban",
+          "lat": 19.076,
+          "lng": 72.8777,
+          "mandals": [
+            "Andheri",
+            "Borivali",
+            "Kurla"
+          ]
+        },
+        {
+          "name": "Nagpur",
+          "lat": 21.1458,
+          "lng": 79.0882,
+          "mandals": [
+            "Nagpur Urban",
+            "Nagpur Rural",
+            "Kamptee",
+            "Hingna",
+            "Katol",
+            "Narkhed",
+            "Ramtek",
+            "Savner",
+            "Umred"
+          ]
+        },
+        {
+          "name": "Solapur",
+          "lat": 17.6599,
+          "lng": 75.9064,
+          "mandals": [
+            "Solapur North",
+            "Solapur South",
+            "Barshi",
+            "Pandharpur",
+            "Sangola",
+            "Akkalkot",
+            "Madha",
+            "Karmala",
+            "Mohol"
+          ]
+        },
+        {
+          "name": "Nanded",
+          "lat": 19.1383,
+          "lng": 77.321,
+          "mandals": [
+            "Nanded",
+            "Deglur",
+            "Biloli",
+            "Mukhed",
+            "Kinwat",
+            "Hadgaon",
+            "Bhokar",
+            "Kandhar",
+            "Loha"
+          ]
+        },
+        {
+          "name": "Latur",
+          "lat": 18.4088,
+          "lng": 76.5604,
+          "mandals": [
+            "Latur",
+            "Ausa",
+            "Nilanga",
+            "Udgir",
+            "Ahmedpur",
+            "Chakur",
+            "Renapur",
+            "Deoni"
+          ]
+        },
+        {
+          "name": "Kolhapur",
+          "lat": 16.705,
+          "lng": 74.2433,
+          "mandals": [
+            "Karvir",
+            "Hatkanangale",
+            "Shirol",
+            "Kagal",
+            "Gadhinglaj",
+            "Panhala",
+            "Radhanagari",
+            "Shahuwadi"
+          ]
+        },
+        {
+          "name": "Amravati",
+          "lat": 20.9374,
+          "lng": 77.7796,
+          "mandals": [
+            "Amravati",
+            "Achalpur",
+            "Morshi",
+            "Warud",
+            "Chandur Bazar",
+            "Daryapur",
+            "Anjangaon Surji",
+            "Teosa"
+          ]
+        },
+        {
+          "name": "Akola",
+          "lat": 20.7002,
+          "lng": 77.0082,
+          "mandals": [
+            "Akola",
+            "Akot",
+            "Balapur",
+            "Murtizapur",
+            "Patur",
+            "Telhara",
+            "Barshitakli"
+          ]
+        },
+        {
+          "name": "Chhatrapati Sambhajinagar",
+          "lat": 19.8762,
+          "lng": 75.3433,
+          "mandals": [
+            "Chhatrapati Sambhajinagar",
+            "Paithan",
+            "Gangapur",
+            "Vaijapur",
+            "Kannad",
+            "Sillod",
+            "Khuldabad",
+            "Phulambri"
+          ]
+        },
+        {
+          "name": "Jalgaon",
+          "lat": 21.0077,
+          "lng": 75.5626,
+          "mandals": [
+            "Jalgaon",
+            "Bhusawal",
+            "Amalner",
+            "Chalisgaon",
+            "Chopda",
+            "Pachora",
+            "Raver",
+            "Yawal",
+            "Erandol"
+          ]
+        },
+        {
+          "name": "Sangli",
+          "lat": 16.8524,
+          "lng": 74.5815,
+          "mandals": [
+            "Miraj",
+            "Tasgaon",
+            "Walwa (Islampur)",
+            "Khanapur (Vita)",
+            "Jat",
+            "Palus",
+            "Kadegaon",
+            "Atpadi"
+          ]
+        },
+        {
+          "name": "Yavatmal",
+          "lat": 20.3888,
+          "lng": 78.1204,
+          "mandals": [
+            "Yavatmal",
+            "Pusad",
+            "Umarkhed",
+            "Digras",
+            "Darwha",
+            "Wani",
+            "Pandharkawada",
+            "Ghatanji",
+            "Arni"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Manipur",
+      "type": "state",
+      "lat": 24.81,
+      "lng": 93.93,
+      "districts": [
+        {
+          "name": "Imphal West",
+          "lat": 24.817,
+          "lng": 93.9368,
+          "mandals": [
+            "Lamphelpat",
+            "Patsoi",
+            "Lamsang",
+            "Wangoi"
+          ]
+        },
+        {
+          "name": "Imphal East",
+          "lat": 24.808,
+          "lng": 93.981,
+          "mandals": [
+            "Porompat",
+            "Keirao Bitra",
+            "Sawombung",
+            "Jiribam"
+          ]
+        },
+        {
+          "name": "Thoubal",
+          "lat": 24.639,
+          "lng": 94.008,
+          "mandals": [
+            "Thoubal",
+            "Lilong",
+            "Kakching"
+          ]
+        },
+        {
+          "name": "Bishnupur",
+          "lat": 24.607,
+          "lng": 93.776,
+          "mandals": [
+            "Bishnupur",
+            "Nambol",
+            "Moirang"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ML",
+      "name": "Meghalaya",
+      "type": "state",
+      "lat": 25.57,
+      "lng": 91.89,
+      "districts": [
+        {
+          "name": "East Khasi Hills (Shillong)",
+          "lat": 25.5788,
+          "lng": 91.8933,
+          "mandals": [
+            "Mylliem",
+            "Mawphlang",
+            "Mawsynram",
+            "Sohra (Shella Bholaganj)",
+            "Pynursla",
+            "Mawryngkneng"
+          ]
+        },
+        {
+          "name": "West Garo Hills (Tura)",
+          "lat": 25.5142,
+          "lng": 90.2032,
+          "mandals": [
+            "Rongram (Tura)",
+            "Selsella",
+            "Dadenggre",
+            "Dalu",
+            "Tikrikilla"
+          ]
+        },
+        {
+          "name": "Ri Bhoi",
+          "lat": 25.901,
+          "lng": 91.882,
+          "mandals": [
+            "Umling (Nongpoh)",
+            "Umsning",
+            "Jirang",
+            "Bhoirymbong"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MZ",
+      "name": "Mizoram",
+      "type": "state",
+      "lat": 23.72,
+      "lng": 92.71,
+      "districts": [
+        {
+          "name": "Aizawl",
+          "lat": 23.7271,
+          "lng": 92.7176,
+          "mandals": [
+            "Tlangnuam (Aizawl)",
+            "Aibawk",
+            "Darlawn",
+            "Thingsulthliah",
+            "Phullen"
+          ]
+        },
+        {
+          "name": "Lunglei",
+          "lat": 22.888,
+          "lng": 92.733,
+          "mandals": [
+            "Lunglei",
+            "Hnahthial",
+            "Lungsen",
+            "Bunghmun"
+          ]
+        },
+        {
+          "name": "Champhai",
+          "lat": 23.456,
+          "lng": 93.329,
+          "mandals": [
+            "Champhai",
+            "Khawbung",
+            "Ngopa",
+            "East Lungdar"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Nagaland",
+      "type": "state",
+      "lat": 25.67,
+      "lng": 94.1,
+      "districts": [
+        {
+          "name": "Kohima",
+          "lat": 25.6751,
+          "lng": 94.1086,
+          "mandals": [
+            "Kohima Sadar",
+            "Jakhama",
+            "Chiephobozou",
+            "Sechu-Zubza",
+            "Kezocha"
+          ]
+        },
+        {
+          "name": "Dimapur",
+          "lat": 25.9063,
+          "lng": 93.7276,
+          "mandals": [
+            "Dimapur Sadar",
+            "Dhansiripar",
+            "Kuhuboto",
+            "Nihokhu"
+          ]
+        },
+        {
+          "name": "Mokokchung",
+          "lat": 26.322,
+          "lng": 94.523,
+          "mandals": [
+            "Ongpangkong",
+            "Mangkolemba",
+            "Tuli",
+            "Changtongya",
+            "Longchem"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "OD",
+      "name": "Odisha",
+      "type": "state",
+      "lat": 20.29,
+      "lng": 85.82,
+      "districts": [
+        {
+          "name": "Khordha (Bhubaneswar)",
+          "lat": 20.2961,
+          "lng": 85.8245,
+          "mandals": [
+            "Bhubaneswar",
+            "Khordha",
+            "Jatni",
+            "Balianta",
+            "Balipatna",
+            "Tangi",
+            "Banpur"
+          ]
+        },
+        {
+          "name": "Cuttack",
+          "lat": 20.4625,
+          "lng": 85.8828,
+          "mandals": [
+            "Cuttack Sadar",
+            "Athagarh",
+            "Banki",
+            "Salipur",
+            "Niali",
+            "Tangi-Choudwar",
+            "Mahanga"
+          ]
+        },
+        {
+          "name": "Ganjam (Berhampur)",
+          "lat": 19.3149,
+          "lng": 84.7941,
+          "mandals": [
+            "Berhampur",
+            "Chhatrapur",
+            "Aska",
+            "Bhanjanagar",
+            "Hinjilicut",
+            "Digapahandi",
+            "Kodala"
+          ]
+        },
+        {
+          "name": "Sambalpur",
+          "lat": 21.4669,
+          "lng": 83.9812,
+          "mandals": [
+            "Sambalpur",
+            "Rairakhol",
+            "Kuchinda",
+            "Dhankauda",
+            "Maneswar",
+            "Rengali",
+            "Jujumura"
+          ]
+        },
+        {
+          "name": "Koraput",
+          "lat": 18.8135,
+          "lng": 82.7123,
+          "mandals": [
+            "Koraput",
+            "Jeypore",
+            "Kotpad",
+            "Semiliguda",
+            "Laxmipur",
+            "Borigumma",
+            "Nandapur"
+          ]
+        },
+        {
+          "name": "Balasore",
+          "lat": 21.4942,
+          "lng": 86.9317,
+          "mandals": [
+            "Balasore",
+            "Jaleswar",
+            "Bhograi",
+            "Basta",
+            "Soro",
+            "Nilgiri",
+            "Remuna"
+          ]
+        },
+        {
+          "name": "Bargarh",
+          "lat": 21.335,
+          "lng": 83.621,
+          "mandals": [
+            "Bargarh",
+            "Attabira",
+            "Bhatli",
+            "Padampur",
+            "Sohela",
+            "Barpali",
+            "Bheden"
+          ]
+        },
+        {
+          "name": "Kalahandi",
+          "lat": 19.9137,
+          "lng": 83.1649,
+          "mandals": [
+            "Bhawanipatna",
+            "Junagarh",
+            "Dharamgarh",
+            "Kesinga",
+            "Madanpur Rampur",
+            "Lanjigarh",
+            "Jaipatna"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PB",
+      "name": "Punjab",
+      "type": "state",
+      "lat": 30.9,
+      "lng": 75.85,
+      "districts": [
+        {
+          "name": "Ludhiana (Khanna)",
+          "lat": 30.7071,
+          "lng": 76.222,
+          "mandals": [
+            "Ludhiana East",
+            "Ludhiana West",
+            "Khanna",
+            "Jagraon",
+            "Samrala",
+            "Payal",
+            "Raikot"
+          ]
+        },
+        {
+          "name": "Amritsar",
+          "lat": 31.634,
+          "lng": 74.8723,
+          "mandals": [
+            "Amritsar I",
+            "Amritsar II",
+            "Ajnala",
+            "Baba Bakala",
+            "Majitha",
+            "Lopoke"
+          ]
+        },
+        {
+          "name": "Jalandhar",
+          "lat": 31.326,
+          "lng": 75.5762,
+          "mandals": [
+            "Jalandhar I",
+            "Jalandhar II",
+            "Nakodar",
+            "Phillaur",
+            "Shahkot"
+          ]
+        },
+        {
+          "name": "Patiala",
+          "lat": 30.3398,
+          "lng": 76.3869,
+          "mandals": [
+            "Patiala",
+            "Rajpura",
+            "Nabha",
+            "Samana",
+            "Patran",
+            "Dudhan Sadhan"
+          ]
+        },
+        {
+          "name": "Bathinda",
+          "lat": 30.211,
+          "lng": 74.9455,
+          "mandals": [
+            "Bathinda",
+            "Rampura Phul",
+            "Talwandi Sabo",
+            "Maur",
+            "Goniana",
+            "Bhagta Bhai Ka"
+          ]
+        },
+        {
+          "name": "Sangrur",
+          "lat": 30.2458,
+          "lng": 75.8421,
+          "mandals": [
+            "Sangrur",
+            "Sunam",
+            "Dhuri",
+            "Moonak",
+            "Lehra",
+            "Bhawanigarh",
+            "Dirba"
+          ]
+        },
+        {
+          "name": "Ferozepur",
+          "lat": 30.9331,
+          "lng": 74.6225,
+          "mandals": [
+            "Ferozepur",
+            "Zira",
+            "Guru Har Sahai",
+            "Talwandi Bhai",
+            "Makhu"
+          ]
+        },
+        {
+          "name": "Hoshiarpur",
+          "lat": 31.5143,
+          "lng": 75.9115,
+          "mandals": [
+            "Hoshiarpur",
+            "Dasuya",
+            "Mukerian",
+            "Garhshankar",
+            "Tanda"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "RJ",
+      "name": "Rajasthan",
+      "type": "state",
+      "lat": 26.91,
+      "lng": 75.78,
+      "districts": [
+        {
+          "name": "Jaipur",
+          "lat": 26.9124,
+          "lng": 75.7873,
+          "mandals": [
+            "Jaipur",
+            "Sanganer",
+            "Amer",
+            "Bassi",
+            "Chomu",
+            "Chaksu",
+            "Phulera",
+            "Shahpura"
+          ]
+        },
+        {
+          "name": "Jodhpur",
+          "lat": 26.2389,
+          "lng": 73.0243,
+          "mandals": [
+            "Jodhpur",
+            "Luni",
+            "Bilara",
+            "Osian",
+            "Shergarh",
+            "Bhopalgarh",
+            "Bawadi"
+          ]
+        },
+        {
+          "name": "Kota",
+          "lat": 25.2138,
+          "lng": 75.8648,
+          "mandals": [
+            "Ladpura (Kota)",
+            "Sangod",
+            "Ramganj Mandi",
+            "Pipalda",
+            "Digod",
+            "Kanthun"
+          ]
+        },
+        {
+          "name": "Udaipur",
+          "lat": 24.5854,
+          "lng": 73.7125,
+          "mandals": [
+            "Girwa (Udaipur)",
+            "Mavli",
+            "Vallabhnagar",
+            "Kherwara",
+            "Gogunda",
+            "Jhadol",
+            "Kotda"
+          ]
+        },
+        {
+          "name": "Sri Ganganagar",
+          "lat": 29.9038,
+          "lng": 73.8772,
+          "mandals": [
+            "Sri Ganganagar",
+            "Suratgarh",
+            "Raisinghnagar",
+            "Anupgarh",
+            "Padampur",
+            "Sadulshahar",
+            "Gharsana"
+          ]
+        },
+        {
+          "name": "Bikaner",
+          "lat": 28.0229,
+          "lng": 73.3119,
+          "mandals": [
+            "Bikaner",
+            "Nokha",
+            "Lunkaransar",
+            "Dungargarh",
+            "Kolayat",
+            "Khajuwala",
+            "Poogal"
+          ]
+        },
+        {
+          "name": "Alwar",
+          "lat": 27.553,
+          "lng": 76.6346,
+          "mandals": [
+            "Alwar",
+            "Behror",
+            "Tijara",
+            "Kishangarh Bas",
+            "Ramgarh",
+            "Rajgarh",
+            "Laxmangarh",
+            "Thanagazi"
+          ]
+        },
+        {
+          "name": "Nagaur",
+          "lat": 27.202,
+          "lng": 73.7339,
+          "mandals": [
+            "Nagaur",
+            "Merta",
+            "Degana",
+            "Didwana",
+            "Makrana",
+            "Parbatsar",
+            "Kuchaman",
+            "Jayal"
+          ]
+        },
+        {
+          "name": "Ajmer",
+          "lat": 26.4499,
+          "lng": 74.6399,
+          "mandals": [
+            "Ajmer",
+            "Kishangarh",
+            "Beawar",
+            "Nasirabad",
+            "Kekri",
+            "Sarwar",
+            "Pushkar",
+            "Pisangan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Sikkim",
+      "type": "state",
+      "lat": 27.33,
+      "lng": 88.61,
+      "districts": [
+        {
+          "name": "Gangtok",
+          "lat": 27.3389,
+          "lng": 88.6065,
+          "mandals": [
+            "Gangtok",
+            "Pakyong",
+            "Rongli",
+            "Rhenock"
+          ]
+        },
+        {
+          "name": "Namchi",
+          "lat": 27.1667,
+          "lng": 88.3639,
+          "mandals": [
+            "Namchi",
+            "Ravongla",
+            "Jorethang",
+            "Yangang"
+          ]
+        },
+        {
+          "name": "Gyalshing",
+          "lat": 27.2896,
+          "lng": 88.2576,
+          "mandals": [
+            "Gyalshing",
+            "Soreng",
+            "Dentam",
+            "Yuksom"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tamil Nadu",
+      "type": "state",
+      "lat": 11.12,
+      "lng": 78.65,
+      "districts": [
+        {
+          "name": "Chennai",
+          "lat": 13.0827,
+          "lng": 80.2707,
+          "mandals": [
+            "Egmore",
+            "Mylapore",
+            "Guindy",
+            "Velachery",
+            "Ambattur",
+            "Sholinganallur",
+            "Madhavaram",
+            "Thiruvottiyur"
+          ]
+        },
+        {
+          "name": "Coimbatore",
+          "lat": 11.0168,
+          "lng": 76.9558,
+          "mandals": [
+            "Coimbatore North",
+            "Coimbatore South",
+            "Pollachi",
+            "Mettupalayam",
+            "Sulur",
+            "Annur",
+            "Valparai",
+            "Kinathukadavu"
+          ]
+        },
+        {
+          "name": "Madurai",
+          "lat": 9.9252,
+          "lng": 78.1198,
+          "mandals": [
+            "Madurai North",
+            "Madurai South",
+            "Melur",
+            "Thirumangalam",
+            "Usilampatti",
+            "Vadipatti",
+            "Peraiyur"
+          ]
+        },
+        {
+          "name": "Salem",
+          "lat": 11.6643,
+          "lng": 78.146,
+          "mandals": [
+            "Salem",
+            "Attur",
+            "Mettur",
+            "Omalur",
+            "Sankari",
+            "Edappadi",
+            "Vazhapadi",
+            "Yercaud"
+          ]
+        },
+        {
+          "name": "Erode",
+          "lat": 11.341,
+          "lng": 77.7172,
+          "mandals": [
+            "Erode",
+            "Gobichettipalayam",
+            "Bhavani",
+            "Sathyamangalam",
+            "Perundurai",
+            "Anthiyur",
+            "Kodumudi"
+          ]
+        },
+        {
+          "name": "Thanjavur",
+          "lat": 10.787,
+          "lng": 79.1378,
+          "mandals": [
+            "Thanjavur",
+            "Kumbakonam",
+            "Pattukkottai",
+            "Papanasam",
+            "Orathanadu",
+            "Thiruvaiyaru",
+            "Peravurani"
+          ]
+        },
+        {
+          "name": "Tiruchirappalli",
+          "lat": 10.7905,
+          "lng": 78.7047,
+          "mandals": [
+            "Srirangam",
+            "Tiruchirappalli East",
+            "Tiruchirappalli West",
+            "Lalgudi",
+            "Manapparai",
+            "Musiri",
+            "Thuraiyur"
+          ]
+        },
+        {
+          "name": "Krishnagiri",
+          "lat": 12.5186,
+          "lng": 78.2137,
+          "mandals": [
+            "Krishnagiri",
+            "Hosur",
+            "Denkanikottai",
+            "Pochampalli",
+            "Uthangarai",
+            "Bargur",
+            "Shoolagiri"
+          ]
+        },
+        {
+          "name": "Dindigul",
+          "lat": 10.3673,
+          "lng": 77.9803,
+          "mandals": [
+            "Dindigul East",
+            "Dindigul West",
+            "Palani",
+            "Kodaikanal",
+            "Oddanchatram",
+            "Natham",
+            "Nilakottai",
+            "Vedasandur"
+          ]
+        },
+        {
+          "name": "Tirunelveli",
+          "lat": 8.7139,
+          "lng": 77.7567,
+          "mandals": [
+            "Tirunelveli",
+            "Palayamkottai",
+            "Ambasamudram",
+            "Cheranmahadevi",
+            "Nanguneri",
+            "Radhapuram",
+            "Tisayanvilai"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TR",
+      "name": "Tripura",
+      "type": "state",
+      "lat": 23.83,
+      "lng": 91.28,
+      "districts": [
+        {
+          "name": "West Tripura (Agartala)",
+          "lat": 23.8315,
+          "lng": 91.2868,
+          "mandals": [
+            "Sadar (Agartala)",
+            "Mohanpur",
+            "Jirania",
+            "Dukli",
+            "Hezamara"
+          ]
+        },
+        {
+          "name": "Gomati",
+          "lat": 23.5333,
+          "lng": 91.4833,
+          "mandals": [
+            "Udaipur",
+            "Amarpur",
+            "Karbook",
+            "Kakraban",
+            "Matabari"
+          ]
+        },
+        {
+          "name": "North Tripura",
+          "lat": 24.3667,
+          "lng": 92.1667,
+          "mandals": [
+            "Dharmanagar",
+            "Kanchanpur",
+            "Panisagar",
+            "Damcherra"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "UP",
+      "name": "Uttar Pradesh",
+      "type": "state",
+      "lat": 26.84,
+      "lng": 80.94,
+      "districts": [
+        {
+          "name": "Lucknow",
+          "lat": 26.8467,
+          "lng": 80.9462,
+          "mandals": [
+            "Lucknow",
+            "Mohanlalganj",
+            "Bakshi Ka Talab",
+            "Malihabad",
+            "Sarojini Nagar"
+          ]
+        },
+        {
+          "name": "Kanpur Nagar",
+          "lat": 26.4499,
+          "lng": 80.3319,
+          "mandals": [
+            "Kanpur",
+            "Bilhaur",
+            "Ghatampur",
+            "Narwal"
+          ]
+        },
+        {
+          "name": "Agra",
+          "lat": 27.1767,
+          "lng": 78.0081,
+          "mandals": [
+            "Agra",
+            "Etmadpur",
+            "Fatehabad",
+            "Kheragarh",
+            "Kiraoli",
+            "Bah"
+          ]
+        },
+        {
+          "name": "Varanasi",
+          "lat": 25.3176,
+          "lng": 82.9739,
+          "mandals": [
+            "Varanasi",
+            "Pindra",
+            "Raja Talab"
+          ]
+        },
+        {
+          "name": "Prayagraj",
+          "lat": 25.4358,
+          "lng": 81.8463,
+          "mandals": [
+            "Sadar (Prayagraj)",
+            "Phulpur",
+            "Soraon",
+            "Handia",
+            "Karchhana",
+            "Meja",
+            "Bara",
+            "Koraon"
+          ]
+        },
+        {
+          "name": "Meerut",
+          "lat": 28.9845,
+          "lng": 77.7064,
+          "mandals": [
+            "Meerut",
+            "Mawana",
+            "Sardhana"
+          ]
+        },
+        {
+          "name": "Bareilly",
+          "lat": 28.367,
+          "lng": 79.4304,
+          "mandals": [
+            "Bareilly",
+            "Aonla",
+            "Baheri",
+            "Faridpur",
+            "Meerganj",
+            "Nawabganj"
+          ]
+        },
+        {
+          "name": "Gorakhpur",
+          "lat": 26.7606,
+          "lng": 83.3732,
+          "mandals": [
+            "Gorakhpur",
+            "Bansgaon",
+            "Campierganj",
+            "Chauri Chaura",
+            "Gola",
+            "Khajani",
+            "Sahjanwa"
+          ]
+        },
+        {
+          "name": "Muzaffarnagar",
+          "lat": 29.4727,
+          "lng": 77.7085,
+          "mandals": [
+            "Muzaffarnagar",
+            "Budhana",
+            "Jansath",
+            "Khatauli"
+          ]
+        },
+        {
+          "name": "Jhansi",
+          "lat": 25.4484,
+          "lng": 78.5685,
+          "mandals": [
+            "Jhansi",
+            "Garautha",
+            "Mauranipur",
+            "Moth",
+            "Tahrauli"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "UK",
+      "name": "Uttarakhand",
+      "type": "state",
+      "lat": 30.31,
+      "lng": 78.03,
+      "districts": [
+        {
+          "name": "Dehradun",
+          "lat": 30.3165,
+          "lng": 78.0322,
+          "mandals": [
+            "Dehradun",
+            "Rishikesh",
+            "Vikasnagar",
+            "Chakrata",
+            "Doiwala",
+            "Kalsi"
+          ]
+        },
+        {
+          "name": "Udham Singh Nagar",
+          "lat": 28.961,
+          "lng": 79.5152,
+          "mandals": [
+            "Rudrapur",
+            "Kashipur",
+            "Kichha",
+            "Sitarganj",
+            "Khatima",
+            "Jaspur",
+            "Bazpur",
+            "Gadarpur"
+          ]
+        },
+        {
+          "name": "Haridwar",
+          "lat": 29.9457,
+          "lng": 78.1642,
+          "mandals": [
+            "Haridwar",
+            "Roorkee",
+            "Laksar",
+            "Bhagwanpur"
+          ]
+        },
+        {
+          "name": "Nainital",
+          "lat": 29.3919,
+          "lng": 79.4542,
+          "mandals": [
+            "Nainital",
+            "Haldwani",
+            "Ramnagar",
+            "Kaladhungi",
+            "Lalkuan",
+            "Dhari",
+            "Betalghat"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "WB",
+      "name": "West Bengal",
+      "type": "state",
+      "lat": 22.57,
+      "lng": 88.36,
+      "districts": [
+        {
+          "name": "Kolkata",
+          "lat": 22.5726,
+          "lng": 88.3639,
+          "mandals": [
+            "Alipore",
+            "Ballygunge",
+            "Behala",
+            "Jadavpur",
+            "Kasba",
+            "Shyambazar",
+            "Tollygunge"
+          ]
+        },
+        {
+          "name": "Purba Bardhaman",
+          "lat": 23.2324,
+          "lng": 87.8615,
+          "mandals": [
+            "Bardhaman",
+            "Kalna",
+            "Katwa",
+            "Memari",
+            "Guskara",
+            "Jamalpur",
+            "Bhatar",
+            "Raina"
+          ]
+        },
+        {
+          "name": "Hooghly",
+          "lat": 22.9,
+          "lng": 88.39,
+          "mandals": [
+            "Chinsurah",
+            "Chandannagar",
+            "Serampore",
+            "Arambagh",
+            "Tarakeswar",
+            "Singur",
+            "Dhaniakhali"
+          ]
+        },
+        {
+          "name": "Nadia",
+          "lat": 23.471,
+          "lng": 88.5565,
+          "mandals": [
+            "Krishnanagar",
+            "Kalyani",
+            "Ranaghat",
+            "Tehatta",
+            "Nabadwip",
+            "Santipur",
+            "Chakdaha"
+          ]
+        },
+        {
+          "name": "Murshidabad",
+          "lat": 24.1759,
+          "lng": 88.2802,
+          "mandals": [
+            "Baharampur",
+            "Jangipur",
+            "Lalbagh",
+            "Kandi",
+            "Domkal",
+            "Farakka",
+            "Beldanga"
+          ]
+        },
+        {
+          "name": "Malda",
+          "lat": 25.0108,
+          "lng": 88.1411,
+          "mandals": [
+            "English Bazar",
+            "Chanchal",
+            "Gazole",
+            "Habibpur",
+            "Kaliachak",
+            "Ratua",
+            "Old Malda"
+          ]
+        },
+        {
+          "name": "Darjeeling",
+          "lat": 27.036,
+          "lng": 88.2627,
+          "mandals": [
+            "Darjeeling",
+            "Kurseong",
+            "Mirik",
+            "Siliguri",
+            "Matigara",
+            "Naxalbari",
+            "Phansidewa"
+          ]
+        },
+        {
+          "name": "Jalpaiguri",
+          "lat": 26.5435,
+          "lng": 88.7196,
+          "mandals": [
+            "Jalpaiguri",
+            "Malbazar",
+            "Dhupguri",
+            "Maynaguri",
+            "Rajganj",
+            "Nagrakata",
+            "Matiali"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AN",
+      "name": "Andaman & Nicobar Islands",
+      "type": "ut",
+      "lat": 11.62,
+      "lng": 92.72,
+      "districts": [
+        {
+          "name": "South Andaman (Sri Vijaya Puram)",
+          "lat": 11.6234,
+          "lng": 92.7265,
+          "mandals": [
+            "Sri Vijaya Puram (Port Blair)",
+            "Ferrargunj",
+            "Little Andaman"
+          ]
+        },
+        {
+          "name": "North & Middle Andaman",
+          "lat": 12.92,
+          "lng": 92.89,
+          "mandals": [
+            "Diglipur",
+            "Mayabunder",
+            "Rangat"
+          ]
+        },
+        {
+          "name": "Nicobar",
+          "lat": 7.98,
+          "lng": 93.75,
+          "mandals": [
+            "Car Nicobar",
+            "Nancowry",
+            "Great Nicobar"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Chandigarh",
+      "type": "ut",
+      "lat": 30.73,
+      "lng": 76.77,
+      "districts": [
+        {
+          "name": "Chandigarh",
+          "lat": 30.7333,
+          "lng": 76.7794,
+          "mandals": [
+            "Chandigarh Central",
+            "Chandigarh East",
+            "Chandigarh South",
+            "Manimajra",
+            "Dhanas"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DN",
+      "name": "Dadra & Nagar Haveli and Daman & Diu",
+      "type": "ut",
+      "lat": 20.39,
+      "lng": 72.83,
+      "districts": [
+        {
+          "name": "Dadra & Nagar Haveli (Silvassa)",
+          "lat": 20.2763,
+          "lng": 73.0083,
+          "mandals": [
+            "Silvassa",
+            "Khanvel",
+            "Dadra",
+            "Naroli",
+            "Masat"
+          ]
+        },
+        {
+          "name": "Daman",
+          "lat": 20.3974,
+          "lng": 72.8328,
+          "mandals": [
+            "Nani Daman",
+            "Moti Daman",
+            "Bhimpore"
+          ]
+        },
+        {
+          "name": "Diu",
+          "lat": 20.7144,
+          "lng": 70.9874,
+          "mandals": [
+            "Diu",
+            "Ghoghla",
+            "Vanakbara"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DL",
+      "name": "Delhi (NCT)",
+      "type": "ut",
+      "lat": 28.7,
+      "lng": 77.1,
+      "districts": [
+        {
+          "name": "North Delhi (Azadpur)",
+          "lat": 28.7158,
+          "lng": 77.1773,
+          "mandals": [
+            "Model Town (Azadpur)",
+            "Alipur",
+            "Narela"
+          ]
+        },
+        {
+          "name": "South Delhi",
+          "lat": 28.5245,
+          "lng": 77.1855,
+          "mandals": [
+            "Saket",
+            "Hauz Khas",
+            "Mehrauli"
+          ]
+        },
+        {
+          "name": "East Delhi",
+          "lat": 28.628,
+          "lng": 77.295,
+          "mandals": [
+            "Preet Vihar",
+            "Gandhi Nagar",
+            "Mayur Vihar"
+          ]
+        },
+        {
+          "name": "West Delhi",
+          "lat": 28.6519,
+          "lng": 77.1,
+          "mandals": [
+            "Punjabi Bagh",
+            "Rajouri Garden",
+            "Patel Nagar"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "JK",
+      "name": "Jammu & Kashmir",
+      "type": "ut",
+      "lat": 33.77,
+      "lng": 76.57,
+      "districts": [
+        {
+          "name": "Srinagar",
+          "lat": 34.0837,
+          "lng": 74.7973,
+          "mandals": [
+            "Srinagar North",
+            "Srinagar South",
+            "Srinagar Central",
+            "Shalteng",
+            "Pantha Chowk",
+            "Khanyar",
+            "Chanapora"
+          ]
+        },
+        {
+          "name": "Jammu",
+          "lat": 32.7266,
+          "lng": 74.857,
+          "mandals": [
+            "Jammu",
+            "Akhnoor",
+            "R.S. Pura",
+            "Bishnah",
+            "Marh",
+            "Nagrota",
+            "Khour"
+          ]
+        },
+        {
+          "name": "Anantnag",
+          "lat": 33.7311,
+          "lng": 75.1487,
+          "mandals": [
+            "Anantnag",
+            "Bijbehara",
+            "Pahalgam",
+            "Dooru",
+            "Kokernag",
+            "Shangus"
+          ]
+        },
+        {
+          "name": "Baramulla",
+          "lat": 34.198,
+          "lng": 74.3636,
+          "mandals": [
+            "Baramulla",
+            "Sopore",
+            "Pattan",
+            "Uri",
+            "Tangmarg",
+            "Rafiabad"
+          ]
+        },
+        {
+          "name": "Pulwama",
+          "lat": 33.8716,
+          "lng": 74.8946,
+          "mandals": [
+            "Pulwama",
+            "Pampore",
+            "Tral",
+            "Awantipora",
+            "Rajpora"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Ladakh",
+      "type": "ut",
+      "lat": 34.15,
+      "lng": 77.57,
+      "districts": [
+        {
+          "name": "Leh",
+          "lat": 34.1526,
+          "lng": 77.5771,
+          "mandals": [
+            "Leh",
+            "Nubra",
+            "Nyoma",
+            "Khaltsi",
+            "Durbuk",
+            "Saspol"
+          ]
+        },
+        {
+          "name": "Kargil",
+          "lat": 34.5539,
+          "lng": 76.1349,
+          "mandals": [
+            "Kargil",
+            "Zanskar",
+            "Drass",
+            "Sankoo",
+            "Shakar Chiktan",
+            "Lungnak"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LD",
+      "name": "Lakshadweep",
+      "type": "ut",
+      "lat": 10.56,
+      "lng": 72.64,
+      "districts": [
+        {
+          "name": "Lakshadweep (Kavaratti)",
+          "lat": 10.5593,
+          "lng": 72.6358,
+          "mandals": [
+            "Kavaratti",
+            "Agatti",
+            "Amini",
+            "Andrott",
+            "Kalpeni",
+            "Minicoy"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PY",
+      "name": "Puducherry",
+      "type": "ut",
+      "lat": 11.94,
+      "lng": 79.8,
+      "districts": [
+        {
+          "name": "Puducherry",
+          "lat": 11.9416,
+          "lng": 79.8083,
+          "mandals": [
+            "Puducherry",
+            "Oulgaret",
+            "Villianur",
+            "Bahour",
+            "Ariyankuppam"
+          ]
+        },
+        {
+          "name": "Karaikal",
+          "lat": 10.9254,
+          "lng": 79.838,
+          "mandals": [
+            "Karaikal",
+            "Thirunallar",
+            "Neravy",
+            "Nedungadu",
+            "Kottucherry"
+          ]
+        }
+      ]
+    }
+  ]
+}
